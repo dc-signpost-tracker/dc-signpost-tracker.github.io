@@ -442,6 +442,9 @@ The owner reviewed the site as a first-time reader would and approved:
   Emirates, Saudi Arabia. They are drawn as inline SVG because flag emoji do not show on
   Windows.
 
+- **Digest day moved to Monday (30 Nov 2026):** at the owner's request the weekly digest
+  now runs on Monday mornings, Singapore time (07:38), instead of Wednesdays, "for now".
+
 ## Open
 
 - Seven readings still need checking at their primary source (`data/followups.json`).

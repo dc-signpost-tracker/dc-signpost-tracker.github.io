@@ -109,7 +109,7 @@ calls a signal in either direction flags the call.
 1. `.github/workflows/refresh.yml` runs `scripts/refresh.py` every day. It files new
    documents in `data/inbox.json` with `"state": "new"`. It changes no reading and does
    not touch `last_refreshed`; its own run date is in `data/refresh_status.json`.
-2. The morning digest (an AI task) then, every Wednesday (weekly since 21 Nov 2026; it was
+2. The morning digest (an AI task) then, every Monday morning Singapore time (weekly since 21 Nov 2026; on Wednesdays until 30 Nov 2026; it was
    daily before), covering everything since the last run:
    - **Feeds:** reads every inbox item with `"state": "new"`;
    - **Catalysts:** checks the dated events in `data/calendar.json` that have passed
