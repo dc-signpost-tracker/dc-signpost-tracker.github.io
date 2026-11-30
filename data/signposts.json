@@ -1,5 +1,5 @@
 {
- "last_refreshed": "2026-11-25",
+ "last_refreshed": "2026-11-30",
  "calls": [
   {
    "id": "A",
@@ -68,7 +68,7 @@
       }
      ],
      "status_reviewed_on": "2026-11-20",
-     "last_checked_on": "2026-11-25",
+     "last_checked_on": "2026-11-30",
      "threshold": "Trigger: shortfall below 6,831 megawatts",
      "delta": {
       "dir": "up",
@@ -106,7 +106,7 @@
       }
      ],
      "status_reviewed_on": "2026-11-21",
-     "last_checked_on": "2026-11-25",
+     "last_checked_on": "2026-11-30",
      "threshold": "Trigger: approvals grow over 2 gigawatts a year"
     },
     {
@@ -177,7 +177,7 @@
       }
      ],
      "status_reviewed_on": "2026-11-21",
-     "last_checked_on": "2026-11-25",
+     "last_checked_on": "2026-11-30",
      "threshold": "Trigger: waiting list stops growing; deliveries before 2030 become possible again",
      "verify": "The GE Vernova orders, shipments and backlog are confirmed in its filing with the US Securities and Exchange Commission (linked). The 2029–30 delivery slots are from press reports (Turbomachinery Magazine, Inspenet), not a filed figure. The US order count by maker is from a press report citing McCoy Power Reports (Herald Corporation), a paid source not read directly. Mitsubishi's orders and shipments have not yet been added."
     },
@@ -209,7 +209,7 @@
      ],
      "verify": "The 29 Sep order is confirmed at the linked PJM notice. The amendments, the requested dates and the 30 Nov comment date are confirmed in PJM's filing of 9 Nov 2026 (linked under history), which was read in part. The proposed 1 Mar 2027 bid opening is from press reports and was not confirmed in the passages read.",
      "status_reviewed_on": "2026-11-20",
-     "last_checked_on": "2026-11-25",
+     "last_checked_on": "2026-11-30",
      "threshold": "Trigger: contracts near target, on schedule"
     },
     {
@@ -247,7 +247,7 @@
      ],
      "verify": "The linked notice, read through the saved official passages, confirms the filings it lists, their dates and comment deadlines. The first batch is in the notice of 19 Nov 2026 (https://www.federalregister.gov/documents/2026/11/19/2026-23607/combined-notice-of-filings-1). That Southwest Power Pool filed on 20 Nov, and the absence of a ruling, are from press reports (POWER, updated 23 Nov 2026); its filing has not been confirmed at the regulator.",
      "status_reviewed_on": "2026-11-20",
-     "last_checked_on": "2026-11-25",
+     "last_checked_on": "2026-11-30",
      "threshold": "Trigger: federal regulator approves workable rules"
     },
     {
@@ -294,7 +294,7 @@
      ],
      "verify": "The reliability body's committee papers of 10 Sep 2026 give 27 Jan 2027 as the publication date of the 2026 assessment (https://www.nerc.com/globalassets/who-we-are/standing-committees/rstc/0-rstc-agenda-links/rstc-september-10-_-agenda-package-1.pdf); a schedule can slip.",
      "status_reviewed_on": "2026-11-20",
-     "last_checked_on": "2026-11-25",
+     "last_checked_on": "2026-11-30",
      "threshold": "Trigger: 2026 assessment rates risk lower"
     },
     {
@@ -324,7 +324,7 @@
      "status_reviewed_on": "2026-11-23",
      "threshold": "Trigger: all planned lines approved and on schedule",
      "added": "2026-11-23",
-     "last_checked_on": "2026-11-25"
+     "last_checked_on": "2026-11-30"
     },
     {
      "id": "A8",
@@ -353,7 +353,7 @@
      "status_reviewed_on": "2026-11-23",
      "threshold": "Trigger: tariffs adopted without stalling connections",
      "added": "2026-11-23",
-     "last_checked_on": "2026-11-25"
+     "last_checked_on": "2026-11-30"
     },
     {
      "id": "A9",
@@ -363,12 +363,12 @@
      "track": "Power plants built at data centre sites instead of waiting for a grid connection: how much is announced and how much is operating.",
      "trigger": "Positive if operating on-site capacity grows quickly, showing it is a real way round the connection queue.",
      "status": "none",
-     "headline": "129 gigawatts",
-     "summary": "On-site power announced or operating across 120 plants, on a third-party tracker. An earlier count had only about 2 gigawatts operating",
-     "latest": "A third-party tracker lists 120 on-site power plants totalling 129 gigawatts, from announced to operating, as its page stood on 25 Nov 2026; the page carries no update date. When this signpost was added the same tracker was recorded at 108 plants and 116 gigawatts. It gives no current total for capacity actually operating. An earlier report from the same tracker counted 59 data centres with about 90 gigawatts of on-site power, of which about 2 gigawatts were operating. This is not an official source.",
-     "latestDate": "Tracker as found, 25 Nov 2026",
+     "headline": "131 gigawatts",
+     "summary": "On-site power announced or operating totals 131 gigawatts across 129 plants, on a third-party tracker. An earlier count had only about 2 gigawatts operating",
+     "latest": "A third-party tracker lists 129 on-site power plants totalling 131 gigawatts, from announced to operating, as its page stood on 30 Nov 2026; the page carries no update date. On 25 Nov 2026 the same page showed 120 plants and 129 gigawatts, and when this signpost was added it was recorded at 108 plants and 116 gigawatts. It gives no current total for capacity actually operating. An earlier report from the same tracker counted 59 data centres with about 90 gigawatts of on-site power, of which about 2 gigawatts were operating. This is not an official source.",
+     "latestDate": "Tracker as found, 30 Nov 2026",
      "source_url": "https://cleanview.co/products/behind-the-meter-tracker",
-     "retrieved_on": "2026-11-25",
+     "retrieved_on": "2026-11-30",
      "next": "Tracker updates",
      "sources": "Cleanview tracker of on-site power at data centres; Global Energy Monitor",
      "history": [
@@ -379,6 +379,14 @@
        "brief": "A third-party tracker now lists 120 on-site power plants totalling 129 gigawatts, announced to operating, up from 108 and 116",
        "source_url": "https://cleanview.co/products/behind-the-meter-tracker",
        "retrieved_on": "2026-11-25"
+      },
+      {
+       "date": "2026-11-30",
+       "note": "Tracker page reopened: 129 on-site power plants totalling 131 gigawatts, up from 120 and 129 on 25 Nov 2026",
+       "kind": "reading",
+       "brief": "A third-party tracker now lists 129 on-site power plants totalling 131 gigawatts, announced to operating, up from 120 and 129 five days earlier",
+       "source_url": "https://cleanview.co/products/behind-the-meter-tracker",
+       "retrieved_on": "2026-11-30"
       }
      ],
      "verify": "The tracker's own page and its earlier report were opened directly. The tracker is a private company's product, not an official source, and the trigger is about operating capacity, which the page does not total. The trigger wording is a draft awaiting the owner's confirmation.",
@@ -387,9 +395,9 @@
      "added": "2026-11-23",
      "delta": {
       "dir": "up",
-      "text": "from 116 when first recorded"
+      "text": "from 129 on 25 Nov 2026"
      },
-     "last_checked_on": "2026-11-25"
+     "last_checked_on": "2026-11-30"
     }
    ],
    "bottom_line": "Power stays Severe to 2030. It eases to Moderate after 2030 only if new turbines, the PJM backstop auction and Texas's new 765 kilovolt lines arrive on time, and Texas resumes connecting data centres. On-site power offers a partial way round the queue. Near-term data point the other way."
@@ -420,10 +428,10 @@
      "status": "none",
      "headline": "Disclosure, not limits",
      "summary": "State rules so far mostly require reporting. Texas Senate Bill 338 is proposed, not law; no Arizona statewide pause bill has been found",
-     "latest": "Rules are tightening, so far mostly through disclosure. From 1 Jan 2027 California requires a water-supply assessment before approving a data centre and makes developers fund the water infrastructure they need. Virginia, New Jersey and Utah now require water reporting. Locally, Marana will not supply drinking water to data centres, and Mesa, Avondale and Phoenix cap industrial water use. Proposed: Texas Senate Bill 338 (water-efficient cooling for new data centres), under a Governor-elect who has pledged to pause approvals. No Arizona statewide pause bill has been found yet.",
+     "latest": "Rules are tightening, so far mostly through disclosure. From 1 Jan 2027 California requires a water-supply assessment before a data centre is approved and makes the developer pay the full cost of the water infrastructure it needs (Assembly Bill 2469; a water scarcity plan is also required from 1 Jan 2028). New Jersey requires data centres to report their water and energy use to the state utility regulator every six months (signed 27 Aug 2026). Utah requires data centres that withdraw 75 acre-feet of water a year or more to report planned and actual withdrawals (in force since 6 May 2026). Virginia requires water suppliers to report each month how much water they supply to data centres, from 1 Jan 2027. Locally, Marana will not supply drinking water for data centre cooling, and Mesa, Avondale and Phoenix cap industrial water use. Proposed, not law: Texas Senate Bill 338 would from 1 Sep 2027 require data centres of 100,000 square feet or more to use closed-cycle, dry, saline-water or other water-efficient cooling, and would bar sites that do not comply from connecting to the grid; it sets no cap on volume and no pause. Texas's Governor-elect has pledged to pause approvals. No Arizona statewide pause bill has been found yet.",
      "latestDate": "Baseline, Nov 2026",
-     "source_url": null,
-     "retrieved_on": null,
+     "source_url": "https://capitol.texas.gov/tlodocs/90R/billtext/pdf/SB00338I.pdf",
+     "retrieved_on": "2026-11-30",
      "next": "Texas Legislature convenes 12 Jan 2027; Arizona session opens Jan 2027",
      "sources": "Texas Legislature Online; Arizona Legislature; state bill trackers",
      "history": [
@@ -431,12 +439,17 @@
        "date": "2026-11-25",
        "kind": "note",
        "note": "Reading corrected with the owner's approval: Chandler replaced by Mesa, Avondale and Phoenix; no Arizona statewide pause bill found"
+      },
+      {
+       "date": "2026-11-30",
+       "kind": "note",
+       "note": "Baseline reading checked at source: Texas Senate Bill 338, Utah, New Jersey and Marana read directly; wording corrected (Marana's rule covers cooling water; Virginia's reporting is by water suppliers from 1 Jan 2027; Senate Bill 338 mandates cooling types and is enforced through grid connection)"
       }
      ],
-     "verify": "California's package, including AB 2469, was signed on 21 Sep 2026 and mainly takes effect on 1 Jan 2027 (law firm and press summaries; the governor's own page would not open). Marana's rule and the Mesa, Avondale and Phoenix caps are press-reported. Corrected on 25 Nov 2026 with the owner's approval: Chandler's rules cover siting and noise, not water caps, and no Arizona statewide pause bill was found. Virginia, New Jersey and Utah reporting rules and Texas Senate Bill 338 are still to be checked at source.",
+     "verify": "Read directly on 30 Nov 2026: the text of Texas Senate Bill 338 as filed (linked; its filing date and current status were not checked), Utah's House Bill 76 as enrolled, New Jersey's bill S3379 (second reprint) and the governor's signing release, and Marana's Ordinance 2024.029. California's Assembly Bill 2469 (Chapter 436 of 2026) and Virginia's Senate Bill 553 are from a legislative tracker and law-firm summaries; the legislatures' own pages would not open. The Mesa, Avondale and Phoenix caps are press-reported. Corrected on 25 Nov 2026 with the owner's approval: Chandler's rules cover siting and noise, not water caps, and no Arizona statewide pause bill was found.",
      "status_reviewed_on": "2026-11-23",
      "threshold": "Trigger: a state enacts hard water limits or a pause",
-     "last_checked_on": "2026-11-25"
+     "last_checked_on": "2026-11-30"
     },
     {
      "id": "B2",
@@ -464,7 +477,7 @@
      "verify": "Press-reported only: Bloomberg Law, 22 Jun 2026, quoting metro Atlanta water planners. No utility notice naming a refusal has been found. Softened on 25 Nov 2026 with the owner's approval.",
      "status_reviewed_on": "2026-11-23",
      "threshold": "Trigger: drought-driven curtailment or refusal in a major hub",
-     "last_checked_on": "2026-11-25"
+     "last_checked_on": "2026-11-30"
     },
     {
      "id": "B3",
@@ -495,7 +508,7 @@
      "verify": "The November study (linked; also https://www.usbr.gov/lc/region/g4000/24mo_MIN.pdf), the 2027–28 operating guidelines and the Interior Department's release of 21 Aug 2026 were read directly. The 27% is worked out from the guidelines' figures (760,000 of 2.8 million acre-feet). The September and October projections are from press reports (Newsweek, 17 Sep 2026; 8newsnow, 15 Oct 2026). The earlier statement that the framework allows cuts of up to 3 million acre-feet with central Arizona first in line was not found in the documents read and has been removed.",
      "status_reviewed_on": "2026-11-25",
      "threshold": "Trigger: Lake Mead projected below 1,010 feet, or cuts beyond 1.25 million acre-feet",
-     "last_checked_on": "2026-11-25"
+     "last_checked_on": "2026-11-30"
     },
     {
      "id": "B4",
@@ -528,7 +541,7 @@
      "verify": "Microsoft's statement that all its new designs since August 2024 use this cooling was read directly on its own site (https://www.microsoft.com/en-us/microsoft-cloud/blog/?p=4238); the first sites using it are due online in late 2027. The linked laboratory report gives the figures in litres: 66 billion litres of direct use in 2023 (about 17 billion gallons) and 60 to 124 billion litres for hyperscale sites in 2028 (about 16 to 33 billion gallons). The Project Blue account has not been checked.",
      "status_reviewed_on": "2026-11-23",
      "threshold": "Trigger: the largest cloud sites' on-site use well below the 16 to 33 billion gallons projected for 2028",
-     "last_checked_on": "2026-11-25"
+     "last_checked_on": "2026-11-30"
     },
     {
      "id": "B5",
@@ -556,7 +569,7 @@
      "verify": "The adoption date and the pending amendment were read directly on the water board's page; the plan itself would not open, so the omission of data centres is from press reports (E&E News, 24 Jul 2026; Community Impact). The 2.7% figure was read at the research centre's own release (https://harcresearch.org/news/texas-data-center-boom-could-consume-up-to-161-billion-gallons-of-water-annually-by-2030/). The US$20 billion fund has not been checked.",
      "status_reviewed_on": "2026-11-23",
      "threshold": "Trigger: states plan and fund supply for data centres",
-     "last_checked_on": "2026-11-25"
+     "last_checked_on": "2026-11-30"
     },
     {
      "id": "B6",
@@ -584,7 +597,7 @@
      "verify": "Read directly on the utility's page and on Loudoun County's page on data centres and water (https://www.loudoun.gov/6402/Data-Centers-Water-Considerations).",
      "status_reviewed_on": "2026-11-23",
      "threshold": "Trigger: other hub utilities supply reclaimed water at scale",
-     "last_checked_on": "2026-11-25"
+     "last_checked_on": "2026-11-30"
     },
     {
      "id": "B7",
@@ -612,7 +625,7 @@
      "verify": "The figure was read directly in the linked analysis. Because it is a one-off, there is no scheduled update to compare against. Microsoft's Great Lakes statement has not been checked.",
      "status_reviewed_on": "2026-11-23",
      "threshold": "Trigger: share in water-stressed areas falls below two-thirds",
-     "last_checked_on": "2026-11-25"
+     "last_checked_on": "2026-11-30"
     }
    ]
   },
@@ -668,7 +681,7 @@
       }
      ],
      "status_reviewed_on": "2026-11-20",
-     "last_checked_on": "2026-11-25",
+     "last_checked_on": "2026-11-30",
      "threshold": "Trigger: share falls consistently for several quarters",
      "verify": "Press-reported: Bloomberg and others citing Data Center Watch (September 2026), and ESG Dive citing Relae. The Data Center Watch report itself has not been opened."
     },
@@ -680,12 +693,12 @@
      "track": "Number of US localities with an active pause or ban on new data centres, on the US Data Center Moratorium Tracker. The National League of Cities tracker is used as a cross-check.",
      "trigger": "Positive if the number of active pauses and bans stops rising and pauses expire without being renewed.",
      "status": "none",
-     "headline": "320+ localities",
-     "summary": "At least 320 localities had approved some form of moratorium on large new data centres by 11 Oct 2026. The number still active is to be read from the tracker",
-     "latest": "As of 11 Oct 2026, the US Data Center Moratorium Tracker counted at least 320 US cities, towns, townships, villages and counties that had approved some form of moratorium on large new data centres, up from about 50 active bans plus four permanent bans in the spring. The National League of Cities said in September 2026 that at least 120 communities had adopted moratoria this year.",
-     "latestDate": "11 Oct 2026",
-     "source_url": null,
-     "retrieved_on": null,
+     "headline": "452 pauses and bans",
+     "summary": "The US Data Center Moratorium Tracker showed 452 local pauses and bans in force on 13 Nov 2026: 395 active pauses and 57 permanent bans",
+     "latest": "The US Data Center Moratorium Tracker, last updated on 13 Nov 2026, shows 452 local pauses and bans currently in force: 395 active pauses and 57 permanent bans, across cities, counties, townships, towns and villages. It tracks 529 local actions in all, including 20 pauses that have expired and 41 proposals that were rejected or failed. Seventeen of the pauses still shown as active carry end dates before 30 Nov 2026, so the active count may be slightly overstated until the next update; most active pauses (285) are due to end in 2027. Press reports citing the tracker gave at least 320 approved moratoria as of 11 Oct 2026, and about 50 active plus four permanent bans in the spring; those figures were counted differently and are not directly comparable. The National League of Cities said in September 2026 that at least 120 communities had adopted moratoria this year.",
+     "latestDate": "Tracker update of 13 Nov 2026",
+     "source_url": "https://www.interconnectedcapital.com/research/data-center-moratoriums",
+     "retrieved_on": "2026-11-30",
      "next": "Tracker updates; pauses due to expire in 2027",
      "sources": "US Data Center Moratorium Tracker (Interconnected Capital); National League of Cities Data Center Local Action Tracker as cross-check",
      "history": [
@@ -693,13 +706,18 @@
        "date": "2026-11-25",
        "kind": "note",
        "note": "Owner chose the US Data Center Moratorium Tracker; the trigger now uses the active count"
+      },
+      {
+       "date": "2026-11-30",
+       "kind": "note",
+       "note": "Tracker opened directly for the first time: 452 pauses and bans in force (395 active, 57 permanent) at its update of 13 Nov 2026; headline changed from the press-reported 320+ approved"
       }
      ],
-     "verify": "The 320 figure and the spring figures are as quoted by press and public-interest groups citing the tracker; the tracker itself has not yet been opened. The number still active is to be read from it. Tracker chosen by the owner on 25 Nov 2026.",
+     "verify": "The tracker was opened directly on 30 Nov 2026. Its headline numbers are filled in by the page's own program, so they were worked out from the data table embedded in the page using the page's own definitions (\"currently active\" means active pauses plus permanent bans). The earlier 320 and spring figures are as quoted by press. The National League of Cities tracker opened but showed no counts. Tracker chosen by the owner on 25 Nov 2026. The trigger wording is a draft awaiting the owner's confirmation.",
      "status_reviewed_on": "2026-11-23",
      "threshold": "Trigger: active count stops rising; pauses expire",
      "added": "2026-11-23",
-     "last_checked_on": "2026-11-25"
+     "last_checked_on": "2026-11-30"
     },
     {
      "id": "C3",
@@ -720,7 +738,7 @@
      "history": [],
      "verify": "The linked county document is the proposal put to the vote. The result is confirmed by press reports only (Bisnow, Fox 5). The state permit pauses in New York, Oregon and Texas are not yet verified.",
      "status_reviewed_on": "2026-11-20",
-     "last_checked_on": "2026-11-25",
+     "last_checked_on": "2026-11-30",
      "threshold": "Trigger: a measure that limits local vetoes"
     },
     {
@@ -750,7 +768,7 @@
      "status_reviewed_on": "2026-11-23",
      "threshold": "Trigger: no further pauses or repeals",
      "added": "2026-11-23",
-     "last_checked_on": "2026-11-25"
+     "last_checked_on": "2026-11-30"
     },
     {
      "id": "C5",
@@ -771,7 +789,7 @@
      "history": [],
      "verify": "The New York framework is confirmed at the linked source. The Spartanburg County approvals are from a press report only (Fox Carolina, 18 Nov 2026); the county's own record has not been checked. Virginia's toolkit has not been checked.",
      "status_reviewed_on": "2026-11-21",
-     "last_checked_on": "2026-11-25",
+     "last_checked_on": "2026-11-30",
      "threshold": "Trigger: deals turn opposition into approvals"
     },
     {
@@ -801,7 +819,7 @@
      "status_reviewed_on": "2026-11-23",
      "threshold": "Trigger: construction starts at scale",
      "added": "2026-11-23",
-     "last_checked_on": "2026-11-25"
+     "last_checked_on": "2026-11-30"
     }
    ],
    "bottom_line": "Land stays Severe in both periods: local opposition blocks or delays over half of large projects, more than 320 localities have approved pauses or bans, and no state or federal override of local vetoes is in sight."
@@ -839,7 +857,7 @@
      "history": [],
      "verify": "The linked page covers Noord-Holland. Frankfurt is from press reports; no current date for West London has been found.",
      "status_reviewed_on": "2026-11-20",
-     "last_checked_on": "2026-11-25",
+     "last_checked_on": "2026-11-30",
      "threshold": "Trigger: a core-hub fix before 2030"
     },
     {
@@ -852,16 +870,22 @@
      "status": "none",
      "headline": "37% to core hubs",
      "summary": "37% of new European capacity went to the core hubs in the second quarter of 2026, per one report",
-     "latest": "About 2 gigawatts of grid-ready sites offered in France; 3.4 gigawatts reserved for data centres in Norway. One report puts the five core hubs' share of new European capacity at 37% in the second quarter of 2026.",
-     "latestDate": "Reports to Sep 2026",
-     "source_url": null,
-     "retrieved_on": null,
+     "latest": "About 2 gigawatts of grid-ready sites offered in France. In Norway the grid operator, Statnett, announced on 9 Nov 2026 a temporary stop on new grid reservations, which mainly affects large users such as data centres; it expects to lift the stop by 1 Aug 2027 at the latest, and existing connections are not affected. Statnett says 800 megawatts of data centres are connected today, 4,200 megawatts hold reserved capacity and 9,100 megawatts are in the queue (an earlier press figure put Norway's reservations for data centres at 3.4 gigawatts). One report puts the five core hubs' share of new European capacity at 37% in the second quarter of 2026.",
+     "latestDate": "Reports to Sep 2026; Norway 9 Nov 2026",
+     "source_url": "https://www.statnett.no/om-statnett/nyheter-og-pressemeldinger/nyhetsarkiv-2026/midlertidige-tiltak-for-fortsatt-forsvarlig-systemdrift",
+     "retrieved_on": "2026-11-30",
      "next": "Next quarterly market reports",
      "sources": "Broker market reports; French, Norwegian, Swedish and Finnish grid operators; European day-ahead price data",
-     "history": [],
-     "verify": "From press and industry reports (The Next Web, TechTimes, BloombergNEF). No primary document has been checked. Norway is reviewing its data centre rules.",
+     "history": [
+      {
+       "date": "2026-11-30",
+       "kind": "note",
+       "note": "Baseline context added from Statnett's announcement of 9 Nov 2026: temporary stop on new grid reservations in Norway, to 1 Aug 2027 at the latest"
+      }
+     ],
+     "verify": "Statnett's announcement of 9 Nov 2026 (linked) was read directly; it predates the 12 Nov 2026 baseline, so it is context and cannot by itself change the status. The French figure and the 37% share are from press and industry reports (The Next Web, TechTimes, BloombergNEF) and have not been checked at a primary source.",
      "status_reviewed_on": "2026-11-20",
-     "last_checked_on": "2026-11-25",
+     "last_checked_on": "2026-11-30",
      "threshold": "Trigger: overflow lands at scale outside core hubs"
     },
     {
@@ -905,7 +929,7 @@
      ],
      "verify": "The decree text was read directly in the official gazette (linked). The approval is in the energy ministry's press release (https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/noviembre/el-gobierno-aprueba-el-real-decreto-para-la-sostenibilidad-energ.html). The planned court challenges and the opposition's pledge to repeal are from press reports (El Español, Europa Press, El Correo Gallego, 23 Nov 2026). The opposition's reasons and the minister's figures are also from press reports (El Español, elDiario Aragón, 20 Nov 2026), not from a party or ministry document.",
      "status_reviewed_on": "2026-11-21",
-     "last_checked_on": "2026-11-25",
+     "last_checked_on": "2026-11-30",
      "threshold": "Watch: 80% hourly match, 10 megawatt threshold, five-year phase-in"
     },
     {
@@ -935,7 +959,7 @@
      "status_reviewed_on": "2026-11-23",
      "threshold": "Trigger: speculative projects cleared; earlier firm dates",
      "added": "2026-11-23",
-     "last_checked_on": "2026-11-25"
+     "last_checked_on": "2026-11-30"
     },
     {
      "id": "D5",
@@ -964,7 +988,7 @@
      "status_reviewed_on": "2026-11-23",
      "threshold": "Trigger: connection offers resume around Dublin",
      "added": "2026-11-23",
-     "last_checked_on": "2026-11-25"
+     "last_checked_on": "2026-11-30"
     }
    ],
    "bottom_line": "Power stays Severe in both periods: grid fixes for Noord-Holland, Frankfurt and West London land only in the 2030s, secondary markets are rationing access, and Britain's and Ireland's new connection rules tighten terms rather than add capacity."
@@ -1001,7 +1025,7 @@
      "sources": "European Commission energy directorate; EUR-Lex; public consultations",
      "history": [],
      "status_reviewed_on": "2026-11-20",
-     "last_checked_on": "2026-11-25",
+     "last_checked_on": "2026-11-30",
      "threshold": "Watch: limits near 0.4 litres per kilowatt-hour"
     },
     {
@@ -1031,7 +1055,7 @@
      "status_reviewed_on": "2026-11-23",
      "threshold": "Trigger: reported water use falls year on year",
      "added": "2026-11-23",
-     "last_checked_on": "2026-11-25",
+     "last_checked_on": "2026-11-30",
      "gauge": {
       "label": "Average water use per kilowatt-hour",
       "min": 0,
@@ -1084,7 +1108,7 @@
      ],
      "verify": "The decree text was read directly in the official gazette (linked). The European Union regulation that defines how the 0.1 ratio is calculated was not opened, so its unit is not confirmed from the decree. The planned court challenges and the opposition's pledge to repeal are from press reports (El Español, Europa Press, El Correo Gallego, 23 Nov 2026).",
      "status_reviewed_on": "2026-11-21",
-     "last_checked_on": "2026-11-25",
+     "last_checked_on": "2026-11-30",
      "threshold": "Watch: 0.1 litres per kilowatt-hour or less"
     },
     {
@@ -1115,7 +1139,7 @@
      ],
      "verify": "The July figures are at the linked source. The early November statement is from the European Drought Observatory's own site (https://drought.emergency.copernicus.eu/), read directly; it gives no percentage. No earlier year has been loaded for comparison.",
      "status_reviewed_on": "2026-11-21",
-     "last_checked_on": "2026-11-25",
+     "last_checked_on": "2026-11-30",
      "threshold": "Trigger: wider or longer droughts"
     },
     {
@@ -1137,7 +1161,7 @@
      "history": [],
      "verify": "From legal commentary on the law of 26 May 2026. The text of the law has not been checked directly.",
      "status_reviewed_on": "2026-11-20",
-     "last_checked_on": "2026-11-25",
+     "last_checked_on": "2026-11-30",
      "threshold": "Trigger: any refusal on water grounds"
     },
     {
@@ -1167,7 +1191,7 @@
      "status_reviewed_on": "2026-11-23",
      "threshold": "Trigger: objections become routine or lead to refusals",
      "added": "2026-11-23",
-     "last_checked_on": "2026-11-25"
+     "last_checked_on": "2026-11-30"
     }
    ],
    "bottom_line": "Water rises from Minor to Moderate after 2030, as growth moves into the water-scarce south and rules start to make water use a condition for building. Reported water use and water company objections are the early signs to watch."
@@ -1214,7 +1238,7 @@
      "verify": "Press-reported: CNBC and Capacity coverage of the European Data Centre Monitor and STL Partners. The Monitor's own page has not been found.",
      "status_reviewed_on": "2026-11-23",
      "threshold": "Trigger: the count keeps rising after a record 2026",
-     "last_checked_on": "2026-11-25"
+     "last_checked_on": "2026-11-30"
     },
     {
      "id": "F2",
@@ -1226,23 +1250,31 @@
      "status": "none",
      "headline": "12-month cap proposed",
      "summary": "The proposed Cloud and AI Development Act would cap permitting in acceleration zones at 12 months; unlikely to bite before about 2029",
-     "latest": "The European Union's proposed Cloud and AI Development Act would require each member state to designate at least one data centre acceleration zone and would cap permitting there at 12 months from a complete application. In the Council, the Irish Presidency's first compromise text on the data centre part was on the agenda of a working party on 24 Nov 2026; no account of the discussion has been found. A Presidency progress report of 13 Nov says the compromise gives member states 12 months, not 6, to designate a zone and moves the date the act applies from 12 to 18 months after it enters into force. A progress report goes to ministers on 1 Dec 2026. The European Parliament plans to adopt its position on 27 Apr 2027. The act is unlikely to bite before about 2029.",
-     "latestDate": "24 Nov 2026",
-     "source_url": "https://data.consilium.europa.eu/doc/document/ST-15300-2026-INIT/en/pdf",
-     "retrieved_on": "2026-11-25",
-     "next": "Progress report to ministers 1 Dec 2026; Parliament's position 27 Apr 2027",
+     "latest": "The European Union's proposed Cloud and AI Development Act would require each member state to designate at least one data centre acceleration zone and would cap permitting there at 12 months from a complete application. In the Council, a working party discussed the Irish Presidency's first compromise text on the data centre part on 24 Nov 2026. The Presidency's progress report of 26 Nov lists, among the issues still to be worked on, what should trigger the duty to set up a zone and whether designating zones could be made optional for member states; nothing has been decided. As in the earlier report of 13 Nov, the compromise gives member states 12 months, not 6, to designate a zone and moves the date the act applies from 12 to 18 months after it enters into force. The report does not state the time limit for permits, so whether the 12-month cap is unchanged is not confirmed. Ministers are asked to take note of the report on 1 Dec 2026, and the Presidency intends to start a second compromise text in December. The European Parliament plans to adopt its position on 27 Apr 2027. The act is unlikely to bite before about 2029.",
+     "latestDate": "26 Nov 2026",
+     "source_url": "https://data.consilium.europa.eu/doc/document/ST-16007-2026-INIT/en/pdf",
+     "retrieved_on": "2026-11-30",
+     "next": "Ministers take note of the progress report 1 Dec 2026; second compromise text from December 2026; Parliament's position 27 Apr 2027",
      "sources": "Council of the European Union; European Parliament legislative observatory; European Commission",
      "history": [
       {
        "date": "2026-11-25",
        "note": "Baseline reading checked at the Council's documents and the Commission's proposal; a Council working party was scheduled to discuss the first compromise text on 24 Nov 2026, outcome not yet reported",
        "kind": "note"
+      },
+      {
+       "date": "2026-11-26",
+       "note": "Council progress report 16007/26 read directly: making acceleration zones optional is listed as an open issue after the working party of 24 Nov; nothing decided",
+       "kind": "reading",
+       "brief": "A Council progress report lists making data centre acceleration zones optional for member states among the issues still open; nothing has been decided",
+       "source_url": "https://data.consilium.europa.eu/doc/document/ST-16007-2026-INIT/en/pdf",
+       "retrieved_on": "2026-11-30"
       }
      ],
-     "verify": "The Presidency's progress report (linked), the meeting notice for 24 Nov and the Commission's proposal (COM(2026) 502) were read directly. The compromise text itself was not opened, so whether the 12-month permitting cap is unchanged in it is not confirmed. The view that the act is unlikely to bite before about 2029 is worked out from the timeline: Parliament's position is due in April 2027 and the act applies 18 months after it enters into force.",
+     "verify": "The Presidency's progress report of 26 Nov 2026 (Council document 16007/26, linked), the ministers' agenda for 1 Dec, the earlier report of 13 Nov and the Commission's proposal (COM(2026) 502) were read directly. The compromise text itself was not opened, so whether the 12-month permitting cap is unchanged in it is not confirmed. The view that the act is unlikely to bite before about 2029 is worked out from the timeline: Parliament's position is due in April 2027 and the act applies 18 months after it enters into force.",
      "status_reviewed_on": "2026-11-23",
      "threshold": "Trigger: 12-month cap and mandatory zones survive",
-     "last_checked_on": "2026-11-25"
+     "last_checked_on": "2026-11-30"
     },
     {
      "id": "F3",
@@ -1270,7 +1302,7 @@
      "verify": "Read directly on the linked consultation page, in the draft statement and in the three direction letters on gov.uk. The number of AI Growth Zones was not checked.",
      "status_reviewed_on": "2026-11-23",
      "threshold": "Trigger: statement adopted intact; directed projects consented in about 18 months",
-     "last_checked_on": "2026-11-25"
+     "last_checked_on": "2026-11-30"
     },
     {
      "id": "F4",
@@ -1281,11 +1313,11 @@
      "trigger": "Positive if France grants the status, permits follow, and they survive in court.",
      "status": "none",
      "headline": "None granted yet",
-     "summary": "No data centre has been reported as designated a project of major national interest since an April 2026 law allowed it. The government lists 63 suitable sites, 26 already secured by developers",
-     "latest": "Article 15 of the April 2026 simplification law lets large data centres be designated projects of major national interest by decree. No designation has been found; in May 2026 the government told the Senate that the Fouju campus had not applied. The economy ministry lists 63 sites suited to data centres, 26 already secured by a developer and five fast-track sites able to connect more than 700 megawatts within three to four years. On 10 Jul 2026 the Grenoble administrative court suspended the permit for Sesterce's AI data centre at Alixan (40 megawatts at first, up to 80) for lack of an environmental impact study; on 28 Jul a Montreuil court upheld the withdrawal of Segro's permit at Le Bourget.",
-     "latestDate": "Rulings of Jul 2026; site count Jan 2026",
-     "source_url": null,
-     "retrieved_on": null,
+     "summary": "No data centre has been reported as designated a project of major national interest since a May 2026 law allowed it. The government lists 63 suitable sites, 26 already secured by developers",
+     "latest": "France's law of 26 May 2026 on simplifying economic life (Law 2026-403, Article 35) lets data centres be designated projects of major national interest by decree. No designation has been found; in a written answer of 30 Jul 2026 the government told the Senate that the Fouju campus had not applied. The economy ministry said on 30 Jan 2026 that 63 sites suited to data centres had been identified, 26 of them already secured by a developer, with five fast-track sites able to connect more than 700 megawatts within three to four years. On 10 Jul 2026 the Grenoble administrative court suspended the permit for Sesterce's AI data centre at Alixan (40 megawatts at first, up to 80) for lack of an environmental impact study; on 28 Jul a Montreuil court upheld the withdrawal of Segro's permit at Le Bourget.",
+     "latestDate": "Rulings of Jul 2026; site count 30 Jan 2026",
+     "source_url": "https://www.legifrance.gouv.fr/jorf/id/JORFSCTA000054131491",
+     "retrieved_on": "2026-11-30",
      "next": "Any designation decree; ruling on the merits at Alixan",
      "sources": "French economy ministry; French Senate written answers; Grenoble and Montreuil administrative courts; press (Banque des Territoires, AFP)",
      "history": [
@@ -1293,12 +1325,17 @@
        "date": "2026-11-25",
        "kind": "note",
        "note": "Re-sourced from web sources; the owner's legacy analysis is no longer used"
+      },
+      {
+       "date": "2026-11-30",
+       "kind": "note",
+       "note": "Baseline reading checked at source: the law is Law 2026-403 of 26 May 2026, Article 35 (not Article 15 of an April law); the Senate answer on Fouju is dated 30 Jul 2026; site counts confirmed at the ministry's release of 30 Jan 2026"
       }
      ],
-     "verify": "Press and official summaries read via search results; the ministry's page would not open and the decree register has not been checked. The Alixan court order exists on the court's site but was not opened in full.",
+     "verify": "Read directly on 30 Nov 2026: the law in the official journal (linked), the Senate written answer of 30 Jul 2026 on Fouju, and the economy ministry's release of 30 Jan 2026 with the site counts. That no designation has been made rests on searches; the official register of decrees could not be opened to confirm it. The two court rulings are from press reports; the Alixan order exists on the court's site but was not opened in full.",
      "status_reviewed_on": "2026-11-23",
      "threshold": "Trigger: status granted and permits survive court challenges",
-     "last_checked_on": "2026-11-25"
+     "last_checked_on": "2026-11-30"
     },
     {
      "id": "F5",
@@ -1309,8 +1346,8 @@
      "trigger": "Negative if bans or pauses spread to further countries or hubs. Scotland reopening consents on clear terms would count the other way.",
      "status": "none",
      "headline": "Netherlands and Scotland",
-     "summary": "Dutch zoning confines hyperscale sites to two areas; Scotland requires large applications to be notified to ministers and expects none to be decided before national guidance",
-     "latest": "The Netherlands confines new hyperscale data centres to two designated areas, and Amsterdam has barred new data centres and expansions until at least 2030, according to press reports. Frankfurt limits new colocation data centres to designated districts. In Scotland the government has not imposed a pause: since September 2026 planning authorities must notify ministers of data centre applications above 50 megawatts, the Scottish Parliament passed a non-binding motion that no decisions be made until guidance is issued, and the minister said a moratorium is not necessary. The government says it does not expect any such application to be decided before the guidance, which it has promised before Christmas 2026.",
+     "summary": "Dutch zoning confines hyperscale sites to two municipalities; Scotland requires large applications to be notified to ministers and expects none to be decided before national guidance",
+     "latest": "The Netherlands bars new hyperscale data centres (more than 10 hectares and 70 megawatts or more) everywhere except designated sites in two municipalities, Het Hogeland and Hollands Kroon, under a national rule in force since 1 Jan 2024. Amsterdam's policy allows no new data centres or expansions until 2030, for sites of more than 2,000 square metres and 5 megavolt-amperes, with an exception for applications lodged before 28 Dec 2023. Frankfurt's planning concept, adopted by the city council on 9 Jun 2022, steers data centres that are not for a single company's own use to designated zones; it is not binding by itself and takes effect through development plans. In Scotland the government has not imposed a pause: since September 2026 planning authorities must notify ministers of data centre applications above 50 megawatts, the Scottish Parliament passed a non-binding motion that no decisions be made until guidance is issued, and the minister said a moratorium is not necessary. The government says it does not expect any such application to be decided before the guidance, which it has promised before Christmas 2026.",
      "latestDate": "Baseline, Nov 2026",
      "source_url": "https://www.gov.scot/news/direction-for-new-data-centres/",
      "retrieved_on": "2026-11-25",
@@ -1321,12 +1358,17 @@
        "date": "2026-11-25",
        "note": "Baseline reading checked: Scottish Government documents show a notification rule and guidance due before Christmas 2026, not a government pause",
        "kind": "note"
+      },
+      {
+       "date": "2026-11-30",
+       "kind": "note",
+       "note": "Baseline reading checked at source: Dutch decree, Amsterdam's policy and Frankfurt's planning concept read directly; thresholds and limits added"
       }
      ],
-     "verify": "The Scottish Government's announcements of 17 Aug and 16 Sep 2026 (linked) and the minister's letter of 8 Oct 2026 to a parliamentary committee were read directly. The Dutch, Amsterdam and Frankfurt rules are from press reports (Reuters, 14 Jul 2026) and have not been checked at source; the earlier reading's size thresholds for them could not be confirmed.",
+     "verify": "The Scottish Government's announcements of 17 Aug and 16 Sep 2026 (linked) and the minister's letter of 8 Oct 2026 to a parliamentary committee were read directly. Read directly on 30 Nov 2026: the Dutch decree (Staatsblad 2023, 492), Amsterdam's revised data centre policy for 2020 to 2030 (on a regional agency's site; the city's own page would not open and the revision's adoption date was not found) and the city of Frankfurt's planning pages.",
      "status_reviewed_on": "2026-11-23",
      "threshold": "Trigger: bans or pauses spread beyond the Netherlands and Scotland",
-     "last_checked_on": "2026-11-25"
+     "last_checked_on": "2026-11-30"
     },
     {
      "id": "F6",
@@ -1354,7 +1396,7 @@
      "verify": "The recall, the target date and the absence of a decision were read directly on the linked case page. The size is from press reports. The English appeals have not been checked.",
      "status_reviewed_on": "2026-11-23",
      "threshold": "Trigger: national rulings go against developers",
-     "last_checked_on": "2026-11-25"
+     "last_checked_on": "2026-11-30"
     },
     {
      "id": "F7",
@@ -1383,7 +1425,7 @@
      "status_reviewed_on": "2026-11-23",
      "threshold": "Trigger: appeals mostly granted",
      "added": "2026-11-23",
-     "last_checked_on": "2026-11-25"
+     "last_checked_on": "2026-11-30"
     },
     {
      "id": "F8",
@@ -1411,7 +1453,7 @@
      "verify": "The price figures were read directly in the linked broker report; the €350 comparison is from a press report (Börsen-Zeitung, 18 Feb 2026). The 175 kilometre figure has not been checked.",
      "status_reviewed_on": "2026-11-23",
      "threshold": "Trigger: power-ready plot prices keep climbing",
-     "last_checked_on": "2026-11-25"
+     "last_checked_on": "2026-11-30"
     }
    ]
   },
@@ -1474,7 +1516,7 @@
      "status_reviewed_on": "2026-11-23",
      "threshold": "Trigger: meaningful share committed outside Tokyo and Osaka",
      "added": "2026-11-23",
-     "last_checked_on": "2026-11-25"
+     "last_checked_on": "2026-11-30"
     },
     {
      "id": "G2",
@@ -1510,7 +1552,7 @@
       }
      ],
      "status_reviewed_on": "2026-11-20",
-     "last_checked_on": "2026-11-25",
+     "last_checked_on": "2026-11-30",
      "threshold": "Trigger: regional sites connect in volume by 2028. Watch: a higher exemption threshold (50 to 100 megawatts) widens the route out of Seoul",
      "verify": "The exemption threshold: The threshold, the comment period and the planned special-zone exemption were read directly in the government's announcement (linked) and the ministry's notice of 20 Nov 2026; the attached decree text was not opened. That the special-zone exemption applies regardless of size is from a press report (Energy Daily, 22 Nov 2026). The 60.4% share and the regional price zones are press-reported (Asia Economy, Tech Times)."
     },
@@ -1539,7 +1581,7 @@
      ],
      "verify": "The count of 15 reactors and 14,609 megawatts was read directly in the Japan Atomic Industrial Forum's status sheet of 7 Aug 2026 (linked); it replaces an unverified 13,946 megawatts, at the owner's approval on 25 Nov 2026. The restart date of Unit 6 (9 Feb 2026, from the US Energy Information Administration, https://www.eia.gov/todayinenergy/detail.php?id=67244) is being checked against a press report of 21 Jan 2026. The Unit 7 delay is not stated in the status sheet.",
      "status_reviewed_on": "2026-11-20",
-     "last_checked_on": "2026-11-25",
+     "last_checked_on": "2026-11-30",
      "threshold": "Trigger: restarts continue; Unit 7 on schedule"
     },
     {
@@ -1569,7 +1611,7 @@
      "status_reviewed_on": "2026-11-23",
      "threshold": "Trigger: upgrades in service on schedule",
      "added": "2026-11-23",
-     "last_checked_on": "2026-11-25"
+     "last_checked_on": "2026-11-30"
     },
     {
      "id": "G5",
@@ -1590,7 +1632,7 @@
      "history": [],
      "verify": "From a press report (Seoul Economic Daily) citing the national utility's data. No primary document has been checked.",
      "status_reviewed_on": "2026-11-20",
-     "last_checked_on": "2026-11-25",
+     "last_checked_on": "2026-11-30",
      "threshold": "Trigger: shorter build times, fewer delays"
     }
    ],
@@ -1635,7 +1677,7 @@
       }
      ],
      "status_reviewed_on": "2026-11-20",
-     "last_checked_on": "2026-11-25",
+     "last_checked_on": "2026-11-30",
      "threshold": "Trigger: reserve margin holds and dams stay normal; negative if several dams reach alert or critical"
     },
     {
@@ -1659,7 +1701,7 @@
      "status_reviewed_on": "2026-11-23",
      "threshold": "Trigger: rule adopted with 80% intact",
      "added": "2026-11-23",
-     "last_checked_on": "2026-11-25"
+     "last_checked_on": "2026-11-30"
     },
     {
      "id": "H3",
@@ -1691,7 +1733,7 @@
      ],
      "verify": "The air-cooling statement is confirmed at the linked Bernama interview. It is a stated policy; what has actually been approved since is not verified. The hold on water-cooled expansions until mid-2027 is from press reports only.",
      "status_reviewed_on": "2026-11-20",
-     "last_checked_on": "2026-11-25",
+     "last_checked_on": "2026-11-30",
      "threshold": "Trigger: Johor's approvals move to low-water designs"
     },
     {
@@ -1715,7 +1757,7 @@
      "status_reviewed_on": "2026-11-23",
      "threshold": "Trigger: reclaimed supply grows with capacity",
      "added": "2026-11-23",
-     "last_checked_on": "2026-11-25"
+     "last_checked_on": "2026-11-30"
     },
     {
      "id": "H5",
@@ -1738,7 +1780,7 @@
      "status_reviewed_on": "2026-11-23",
      "threshold": "Trigger: hub states require treated wastewater or low-water cooling",
      "added": "2026-11-23",
-     "last_checked_on": "2026-11-25"
+     "last_checked_on": "2026-11-30"
     }
    ],
    "bottom_line": "Water rises from Moderate to Severe after 2030: growth is concentrated in water-stressed hubs, and in droughts governments put households first. Thailand's reuse rule and Johor's reclaimed water are the main offsets; India's hub states have no binding water rules."
