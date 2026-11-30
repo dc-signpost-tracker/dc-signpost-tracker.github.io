@@ -44,7 +44,8 @@
    "text": "Thailand draft requiring 80% reuse of cooling-tower discharge goes to the national data centre board",
    "sp": [
     "H2"
-   ]
+   ],
+   "outcome": "No report of a board meeting on this date was found. Thai press says the board met on 25 Nov on a different regulation; the building rule with the 80% clause is reported to go to Cabinet in January 2027."
   },
   {
    "d": "2026-11-29",
@@ -53,7 +54,8 @@
    "sp": [
     "D3",
     "E3"
-   ]
+   ],
+   "outcome": "The Partido Popular came first and can reach a majority with Vox (provisional count, press-reported: 132 and 52 seats; a majority is 176). No government has been formed yet and the decree remains in force."
   },
   {
    "d": "2026-12-09",
@@ -147,6 +149,16 @@
     "A2",
     "C3"
    ]
+  },
+  {
+   "d": "2027-01-31",
+   "label": "Jan 2027",
+   "text": "Thailand's draft building rule for data centres, with the 80% water-reuse clause, reported to go to Cabinet",
+   "sp": [
+    "H2"
+   ],
+   "fuzzy": true,
+   "note": "Timetable from press reports, not confirmed"
   },
   {
    "d": "2027-02-28",

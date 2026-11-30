@@ -652,11 +652,11 @@
      "trigger": "Positive if the share of large projects blocked or delayed falls consistently for several quarters.",
      "status": "none",
      "headline": "Over half disrupted",
-     "summary": "Over half of large projects were blocked or delayed in the second quarter of 2026",
-     "latest": "Data Center Watch counted 45 US projects worth about US$68 billion blocked or delayed by local opposition in the second quarter of 2026, more than half of the large-scale developments it tracked that quarter. In the first quarter it counted 75 projects worth about US$130 billion. A separate tracker, Relae, counted 16 projects stopped by community opposition in the third quarter of 2026, up from 7 a year earlier.",
+     "summary": "More than half of the new large projects the tracker began following in the second quarter of 2026 were blocked or delayed, according to Bloomberg",
+     "latest": "Data Center Watch counted 45 US projects worth about US$68 billion blocked or delayed by local opposition in the second quarter of 2026. Those 45 were more than half of the new large projects it began tracking that quarter, according to Bloomberg; the tracker's own page gives no share and no total. In the first quarter it counted 75 projects worth about US$130 billion. A separate tracker, Relae, counted 16 projects stopped by community opposition in the third quarter of 2026, up from 7 a year earlier.",
      "latestDate": "Second quarter 2026 (reported Sep 2026)",
-     "source_url": null,
-     "retrieved_on": null,
+     "source_url": "https://www.datacenterwatch.org/q2-2026",
+     "retrieved_on": "2026-11-30",
      "next": "Third quarter 2026 report pending",
      "sources": "Data Center Watch quarterly reports (as reported by Bloomberg and others); Relae data centre cancellation tracker",
      "gauge": {
@@ -678,12 +678,17 @@
        "date": "2026-11-25",
        "kind": "note",
        "note": "Trigger changed by the owner from a 25% threshold, which had no basis, to a consistent fall in the share over several quarters"
+      },
+      {
+       "date": "2026-11-30",
+       "kind": "note",
+       "note": "Wording corrected with the owner's approval: 'over half' is of the new large projects the tracker began following that quarter (Bloomberg); count confirmed on the tracker's page"
       }
      ],
      "status_reviewed_on": "2026-11-20",
      "last_checked_on": "2026-11-30",
      "threshold": "Trigger: share falls consistently for several quarters",
-     "verify": "Press-reported: Bloomberg and others citing Data Center Watch (September 2026), and ESG Dive citing Relae. The Data Center Watch report itself has not been opened."
+     "verify": "The tracker's second-quarter page (linked) was read directly and confirms 45 projects worth nearly US$68 billion. The share is press-reported: Bloomberg (21 Sep 2026) says the 45 were more than half of the new large-scale developments the tracker began following in the quarter; no underlying total is published. The first-quarter figures and the Relae count are also from press (Bloomberg; ESG Dive). Wording corrected on 30 Nov 2026 with the owner's approval."
     },
     {
      "id": "C2",
@@ -897,12 +902,12 @@
      "trigger": "Watch the 80% hourly renewables match, the 10 megawatt threshold and the five-year phase-in.",
      "status": "neg",
      "headline": "In force",
-     "summary": "Spain's decree took effect on 22 Nov 2026 with the 80% hourly renewables match kept; a court challenge is announced and the election of 29 Nov lies ahead",
-     "latest": "Spain's royal decree on data centres (Royal Decree 1032/2026) was published in the official gazette on 21 Nov 2026 and has been in force since 22 Nov. The Council of Ministers approved it on 20 Nov, nine days before the general election. The terms this signpost watches are all in the published text. It applies to data centres with a grid access capacity of 10 megawatts or more, including projects that hold grid permits but are not yet connected; sites already connected are outside it. There are two separate 80% tests. In every hour, at least 80% of the electricity used must be backed by renewable power generated in that same hour. And 80% of total consumption must come from self-generation or long-term contracts with renewable or storage plants in Spain that are no more than 36 months older than the data centre, with exceptions that include solar plants which had no such contract when the decree took effect. For five years there is an easier route for sites able to cut their demand to zero when the grid operator calls: 60% in peak-tariff hours until the end of 2028, then 70% in peak hours and 60% in the next tariff band; it is open only to sites operating before 31 Dec 2030. Projects that hold permits have six months to show they comply or the permits lapse; pending applications are refused after three months; either can withdraw within six months without losing its deposits. A site that falls short pays a monthly charge of between €6 and €25 per megawatt-hour on the test for new renewable supply, and between €2 and €16 on the hourly test. The published text does not contain the loss of grid-access rights for up to three years that was reported at approval; it says permits can be suspended or revoked only as existing laws provide. What is not settled: the data centre industry association said on 23 Nov 2026 that it would go to the Supreme Court within days and ask for the decree to be suspended; no filing had been confirmed when this was written. The regional governments of Aragón and Madrid have said they will also challenge it. The main opposition party, the Partido Popular (People's Party), has repeated that it would repeal the decree, and the general election is on 29 Nov 2026. Why the opposition objects: its economy spokesman said the decree in practice prohibits new data centres and that the party would replace it with a law that allows them to be built. The regions it governs, among them Aragón and Madrid, host most of the large projects. The government's case: the energy minister said data centres have already been granted about 15 gigawatts of grid access, roughly 40% of Spain's peak demand, and that without the decree households and businesses would pay about €5 billion more on their bills and industry about 25% more for energy.",
-     "latestDate": "21 Nov 2026",
+     "summary": "Spain's decree has been in force since 22 Nov 2026 with the 80% hourly renewables match kept. The party that pledged to repeal it won the election of 29 Nov and a court challenge has been filed, press reports say",
+     "latest": "Spain's royal decree on data centres (Royal Decree 1032/2026) was published in the official gazette on 21 Nov 2026 and has been in force since 22 Nov. The Council of Ministers approved it on 20 Nov, nine days before the general election. The terms this signpost watches are all in the published text. It applies to data centres with a grid access capacity of 10 megawatts or more, including projects that hold grid permits but are not yet connected; sites already connected are outside it. There are two separate 80% tests. In every hour, at least 80% of the electricity used must be backed by renewable power generated in that same hour. And 80% of total consumption must come from self-generation or long-term contracts with renewable or storage plants in Spain that are no more than 36 months older than the data centre, with exceptions that include solar plants which had no such contract when the decree took effect. For five years there is an easier route for sites able to cut their demand to zero when the grid operator calls: 60% in peak-tariff hours until the end of 2028, then 70% in peak hours and 60% in the next tariff band; it is open only to sites operating before 31 Dec 2030. Projects that hold permits have six months to show they comply or the permits lapse; pending applications are refused after three months; either can withdraw within six months without losing its deposits. A site that falls short pays a monthly charge of between €6 and €25 per megawatt-hour on the test for new renewable supply, and between €2 and €16 on the hourly test. The published text does not contain the loss of grid-access rights for up to three years that was reported at approval; it says permits can be suspended or revoked only as existing laws provide. What is not settled: the Partido Popular (People's Party), which pledged before the vote to repeal the decree, came first in the general election of 29 Nov 2026 and can reach a majority with Vox, according to press reports of the provisional count (132 and 52 seats; a majority is 176). No government has been formed, and no statement on the decree since the election has been found. Until a repeal or a court suspension, the decree remains law and its deadlines keep running. The data centre industry association filed a challenge at the Supreme Court on 24 Nov 2026 and asked for the decree to be suspended while the case is heard, according to press reports; the court has not ruled. Aragón's regional government agreed on 26 Nov to file its own challenge, and Madrid has said it will. Why the Partido Popular objects: its economy spokesman said the decree in practice prohibits new data centres and that the party would replace it with a law that allows them to be built. The regions it governs, among them Aragón and Madrid, host most of the large projects. The government's case: the energy minister said data centres have already been granted about 15 gigawatts of grid access, roughly 40% of Spain's peak demand, and that without the decree households and businesses would pay about €5 billion more on their bills and industry about 25% more for energy.",
+     "latestDate": "Decree 21 Nov 2026; election 29 Nov 2026 (press-reported)",
      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24439",
      "retrieved_on": "2026-11-25",
-     "next": "General election 29 Nov 2026; any Supreme Court filing and ruling on suspension; deadlines for pending applications (about 22 Feb 2027) and permit-holders (about 22 May 2027)",
+     "next": "Forming of a new government and any move to repeal the decree; Supreme Court ruling on suspension; deadlines for pending applications (about 22 Feb 2027) and permit-holders (about 22 May 2027)",
      "sources": "Spain's official gazette; Council of Ministers references; energy ministry; Council of State",
      "history": [
       {
@@ -925,10 +930,16 @@
        "brief": "Spain's data centre decree was published and took effect on 22 Nov 2026; the published text keeps the 80% hourly match, the 10 megawatt threshold and the five-year easier route",
        "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24439",
        "retrieved_on": "2026-11-25"
+      },
+      {
+       "date": "2026-11-29",
+       "kind": "reading",
+       "note": "Election of 29 Nov and Supreme Court filing of 24 Nov added from press reports; owner kept the status at Turned negative on 30 Nov 2026",
+       "brief": "The party that pledged to repeal Spain's data centre decree won the election of 29 Nov; the industry's Supreme Court challenge is filed. The decree remains law"
       }
      ],
-     "verify": "The decree text was read directly in the official gazette (linked). The approval is in the energy ministry's press release (https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/noviembre/el-gobierno-aprueba-el-real-decreto-para-la-sostenibilidad-energ.html). The planned court challenges and the opposition's pledge to repeal are from press reports (El Español, Europa Press, El Correo Gallego, 23 Nov 2026). The opposition's reasons and the minister's figures are also from press reports (El Español, elDiario Aragón, 20 Nov 2026), not from a party or ministry document.",
-     "status_reviewed_on": "2026-11-21",
+     "verify": "The decree text was read directly in the official gazette (linked). The approval is in the energy ministry's press release (https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/noviembre/el-gobierno-aprueba-el-real-decreto-para-la-sostenibilidad-energ.html). The planned court challenges and the opposition's pledge to repeal are from press reports (El Español, Europa Press, El Correo Gallego, 23 Nov 2026). The opposition's reasons and the minister's figures are also from press reports (El Español, elDiario Aragón, 20 Nov 2026), not from a party or ministry document. The election result (provisional count; the official results site would not open), the Supreme Court filing of 24 Nov and Aragón's decision of 26 Nov are from press reports (EFE, Europa Press, El Español, Demócrata, 25 to 29 Nov 2026). The owner reviewed this on 30 Nov 2026 and kept the status.",
+     "status_reviewed_on": "2026-11-30",
      "last_checked_on": "2026-11-30",
      "threshold": "Watch: 80% hourly match, 10 megawatt threshold, five-year phase-in"
     },
@@ -1076,12 +1087,12 @@
      "trigger": "The draft requires 0.1 litres per kilowatt-hour or less.",
      "status": "neg",
      "headline": "In force",
-     "summary": "Spain's decree took effect on 22 Nov 2026 keeping the top water-efficiency class; it covers sites of 10 megawatts or more that are not yet connected",
-     "latest": "Spain's royal decree on data centres (Royal Decree 1032/2026) was published in the official gazette on 21 Nov 2026 and has been in force since 22 Nov. The water rule is in the published text: data centres must reach class A, the top class for water use on the European Union's data centre label, once that label exists. Until then the ceiling is a water-use ratio of 0.1 or less, calculated under the European Union's reporting rules; the decree gives the figure without a unit (the draft gave it as litres of water per kilowatt-hour). The text now shows who is covered and when. There is no separate water threshold: the rule applies to every data centre with a grid access capacity of 10 megawatts or more that is applying for grid access or holds permits but was not yet connected on 22 Nov 2026, which is wider than the draft's new sites. Sites already connected are not covered. The level must be met one year after a site starts operating. The text has no exemption for reclaimed or non-drinking water. Projects under European Union digital-sovereignty programmes, such as AI gigafactories, get easier steps: 0.4, then 0.2, then 0.1 for those starting from 2030. What is not settled: the data centre industry association said on 23 Nov 2026 that it would go to the Supreme Court within days and ask for the decree to be suspended; no filing had been confirmed when this was written. The regional governments of Aragón and Madrid have said they will also challenge it. The main opposition party, the Partido Popular (People's Party), has repeated that it would repeal the decree, and the general election is on 29 Nov 2026. The opposition's objections are aimed at the electricity rules; none found so far is aimed at the water rule, but a repeal or suspension would remove both. The government's case is that data centres' demand on the grid would otherwise raise bills for households and industry.",
-     "latestDate": "21 Nov 2026",
+     "summary": "Spain's decree has been in force since 22 Nov 2026 keeping the top water-efficiency class for sites of 10 megawatts or more that are not yet connected. The party that pledged to repeal the decree won the election of 29 Nov, press reports say",
+     "latest": "Spain's royal decree on data centres (Royal Decree 1032/2026) was published in the official gazette on 21 Nov 2026 and has been in force since 22 Nov. The water rule is in the published text: data centres must reach class A, the top class for water use on the European Union's data centre label, once that label exists. Until then the ceiling is a water-use ratio of 0.1 or less, calculated under the European Union's reporting rules; the decree gives the figure without a unit (the draft gave it as litres of water per kilowatt-hour). The text now shows who is covered and when. There is no separate water threshold: the rule applies to every data centre with a grid access capacity of 10 megawatts or more that is applying for grid access or holds permits but was not yet connected on 22 Nov 2026, which is wider than the draft's new sites. Sites already connected are not covered. The level must be met one year after a site starts operating. The text has no exemption for reclaimed or non-drinking water. Projects under European Union digital-sovereignty programmes, such as AI gigafactories, get easier steps: 0.4, then 0.2, then 0.1 for those starting from 2030. What is not settled: the Partido Popular (People's Party), which pledged before the vote to repeal the decree, came first in the general election of 29 Nov 2026 and can reach a majority with Vox, according to press reports of the provisional count (132 and 52 seats; a majority is 176). No government has been formed, and no statement on the decree since the election has been found. Until a repeal or a court suspension, the decree remains law and its deadlines keep running. The data centre industry association filed a challenge at the Supreme Court on 24 Nov 2026 and asked for the decree to be suspended while the case is heard, according to press reports; the court has not ruled. Aragón's regional government agreed on 26 Nov to file its own challenge, and Madrid has said it will. The objections of the Partido Popular and of the court challenges reported so far are aimed at the electricity rules; none found so far is aimed at the water rule, but a repeal or suspension would remove both. The government's case is that data centres' demand on the grid would otherwise raise bills for households and industry.",
+     "latestDate": "Decree 21 Nov 2026; election 29 Nov 2026 (press-reported)",
      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24439",
      "retrieved_on": "2026-11-25",
-     "next": "General election 29 Nov 2026; any Supreme Court filing and ruling on suspension; permit-holders have until about 22 May 2027 to commit to the rule",
+     "next": "Forming of a new government and any move to repeal the decree; Supreme Court ruling on suspension; permit-holders have until about 22 May 2027 to commit to the rule",
      "sources": "Spain's official gazette; energy ministry; river-basin authorities",
      "history": [
       {
@@ -1104,10 +1115,16 @@
        "brief": "Spain's data centre decree took effect on 22 Nov 2026; its water rule covers sites of 10 megawatts or more that are not yet connected, including those already holding permits",
        "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24439",
        "retrieved_on": "2026-11-25"
+      },
+      {
+       "date": "2026-11-29",
+       "kind": "reading",
+       "note": "Election of 29 Nov and Supreme Court filing of 24 Nov added from press reports; owner kept the status at Turned negative on 30 Nov 2026",
+       "brief": "The party that pledged to repeal Spain's data centre decree won the election of 29 Nov; the industry's Supreme Court challenge is filed. The decree remains law"
       }
      ],
-     "verify": "The decree text was read directly in the official gazette (linked). The European Union regulation that defines how the 0.1 ratio is calculated was not opened, so its unit is not confirmed from the decree. The planned court challenges and the opposition's pledge to repeal are from press reports (El Español, Europa Press, El Correo Gallego, 23 Nov 2026).",
-     "status_reviewed_on": "2026-11-21",
+     "verify": "The decree text was read directly in the official gazette (linked). The European Union regulation that defines how the 0.1 ratio is calculated was not opened, so its unit is not confirmed from the decree. The planned court challenges and the opposition's pledge to repeal are from press reports (El Español, Europa Press, El Correo Gallego, 23 Nov 2026). The election result (provisional count; the official results site would not open), the Supreme Court filing of 24 Nov and Aragón's decision of 26 Nov are from press reports (EFE, Europa Press, El Español, Demócrata, 25 to 29 Nov 2026). The owner reviewed this on 30 Nov 2026 and kept the status.",
+     "status_reviewed_on": "2026-11-30",
      "last_checked_on": "2026-11-30",
      "threshold": "Watch: 0.1 litres per kilowatt-hour or less"
     },
@@ -1688,16 +1705,22 @@
      "track": "Thailand's draft rule requiring data centres to treat and reuse at least 80% of the water discharged from cooling towers.",
      "trigger": "Positive if the rule is adopted with the 80% requirement intact.",
      "status": "none",
-     "headline": "Board review 27 Nov",
-     "summary": "Thailand's data centre board reviews a draft on 27 Nov 2026 that would require data centres to reuse 80% of their cooling-tower discharge",
-     "latest": "Thailand's national data centre board is due to consider on 27 Nov 2026 a draft requiring data centres to treat and reuse at least 80% of their monthly cooling-tower discharge. Board consideration comes before the formal steps to issue and publish the rule.",
-     "latestDate": "25 Oct 2026 press report",
+     "headline": "80% reuse in draft",
+     "summary": "A draft Thai building rule would require data centres to reuse at least 80% of their cooling-tower discharge. It has not been adopted",
+     "latest": "A draft Thai building-control regulation for data centres would require them to treat and reuse at least 80% of their monthly cooling-tower discharge, according to press reports of 25 Oct 2026. Those reports said the national data centre board would consider it on 27 Nov 2026; no report of a meeting on that date has been found. Thai press reports that the board met on 25 Nov 2026 and approved changes to a different draft, a Prime Minister's Office regulation on data centres. A report of 5 Nov gives a slower timetable for the building rule: to the Ministry of Interior in November 2026, to Cabinet in January 2027 and into the official gazette in June 2027, taking effect 180 days later. The rule has not been adopted and no official text has been found.",
+     "latestDate": "Press reports to 25 Nov 2026",
      "source_url": null,
      "retrieved_on": null,
-     "next": "Board meeting, 27 Nov 2026",
+     "next": "Cabinet consideration, reported for January 2027; publication reported for June 2027",
      "sources": "The Nation (Thailand); Thai government announcements",
-     "history": [],
-     "verify": "Added on 23 Nov 2026 after a source sweep. The reading comes from search results and press reports; the primary source has not yet been opened. The trigger wording is a draft awaiting the owner's confirmation.",
+     "history": [
+      {
+       "date": "2026-11-30",
+       "kind": "note",
+       "note": "Corrected from press reports with the owner's approval: no board meeting on 27 Nov found; headline changed from 'Board review 27 Nov' to '80% reuse in draft'"
+      }
+     ],
+     "verify": "Press-reported (Thansettakij, 25 Oct, 5 Nov and 25 Nov 2026; The Nation, 25 Oct 2026); no official text or government announcement has been opened. The 80% figure rests on one press chain. Corrected on 30 Nov 2026 with the owner's approval: the card had said the board would review the draft on 27 Nov. The trigger wording is a draft awaiting the owner's confirmation.",
      "status_reviewed_on": "2026-11-23",
      "threshold": "Trigger: rule adopted with 80% intact",
      "added": "2026-11-23",
@@ -1744,16 +1767,23 @@
      "track": "Reclaimed water supplied to Johor's data centres, and the water price they pay.",
      "trigger": "Positive if reclaimed supply grows in step with new capacity.",
      "status": "none",
-     "headline": "12 million litres a day",
-     "summary": "About 12 million litres a day of reclaimed water is supplied to Johor data centres, which pay a dedicated rate of RM5.33 per cubic metre",
-     "latest": "About 12 million litres a day of reclaimed water is supplied to data centre cooling in Johor under an agreement between the national sewerage company and the state water company (June 2026). Since August 2025 data centres in Johor pay a dedicated water rate of RM5.33 per cubic metre. In November 2026 Johor was pushing operators to treat water from polluted rivers, and about 8.5 gigawatts of capacity is reported to be on the way.",
-     "latestDate": "November 2026 press reports",
+     "headline": "Up to 12 million litres a day",
+     "summary": "Agreements signed in August 2025 provide up to 12 million litres a day of reclaimed water to two Johor data centre operators. Data centres pay a dedicated rate of RM5.33 per cubic metre",
+     "latest": "Agreements signed on 11 Aug 2025 between the national sewerage company (Indah Water Konsortium), Johor Special Water and data centre operators provide up to 12 million litres a day of reclaimed water to two operators, Bridge Data Centres and Computility, through a 6.5 kilometre pipeline, according to the national news agency. Press reports describe two further agreements: about 4 million litres a day for a second Bridge site, and a supply to DayOne with no volume given. Since 1 Aug 2025 data centres in Johor pay a dedicated water rate of RM5.33 per cubic metre. On 27 Nov 2026 Johor's chief minister told the state assembly that 19 data centres have 21 million litres a day of treated water approved, against 73 million sought, about 1% of the state's average production, and that the state is pushing operators towards alternative sources; earlier in November it was pressing them to treat water from polluted rivers. A property consultancy puts Johor's pipeline of new data centre capacity at 8,542 megawatts (reported 31 Aug 2026).",
+     "latestDate": "27 Nov 2026 statement (press-reported)",
      "source_url": null,
      "retrieved_on": null,
      "next": "Further reclamation plants; national reclaimed-water policy",
      "sources": "Bernama; New Straits Times; The Star; National Water Services Commission",
-     "history": [],
-     "verify": "Added on 23 Nov 2026 after a source sweep. The reading comes from search results and press reports; the primary source has not yet been opened. The trigger wording is a draft awaiting the owner's confirmation.",
+     "history": [
+      {
+       "date": "2026-11-27",
+       "kind": "reading",
+       "note": "Chief minister's statement of 27 Nov added and agreement details corrected from press reports, with the owner's approval",
+       "brief": "Johor's chief minister said 19 data centres have 21 million litres a day of treated water approved, against 73 million sought"
+      }
+     ],
+     "verify": "Press-reported: Bernama (11 Aug 2025; and 27 Nov 2026 as carried by Malay Mail), The Star (2 and 13 Aug 2025) and the New Straits Times (31 Aug and 5 Nov 2026, citing Knight Frank for the pipeline figure). No document from the water companies or the regulator has been opened. Corrected on 30 Nov 2026 with the owner's approval: the card had dated the agreements to June 2026 and given the pipeline as about 8.5 gigawatts without a source. The trigger wording is a draft awaiting the owner's confirmation.",
      "status_reviewed_on": "2026-11-23",
      "threshold": "Trigger: reclaimed supply grows with capacity",
      "added": "2026-11-23",
