@@ -83,15 +83,15 @@
      "track": "Whether Texas resumes approving large data centre connections: statements and measures from the incoming Governor and Legislature that would extend, widen or lift the pause; the audit of the queue; and, behind those, the Electric Reliability Council of Texas (ERCOT) queue of large loads of 75 megawatts or more and the capacity approved to energise.",
      "trigger": "Positive if approvals grow faster than about 2 gigawatts a year, the approved share rises and the queue stops growing.",
      "status": "none",
-     "headline": "Paused",
-     "summary": "Approvals on hold since 3 Aug 2026; the Governor-elect has pledged a moratorium",
-     "latest": "The Governor-elect has pledged a moratorium on data centre approvals until the Legislature passes new protections; she takes office on 19 Jan 2027 and can replace the current directives. Approvals to energise large data centres have been paused since 3 Aug 2026, and passing the audit does not by itself restart them. She repeated the call on 19 Nov 2026 and accepted that she cannot stop sites already under construction. A Senate bill filed for the session that opens on 12 Jan 2027, reported as Senate Bill 338 with 17 senators behind it, all but one of them Republican, would from 1 Sep 2027 limit new data centres to water-saving cooling, require yearly reports of water use and refuse a grid connection to sites that fall short. It is a filed bill, not law, and it neither extends nor lifts the current pause. Since 12 Nov, environmental permit reviews have resumed. The queue stood at about 475 gigawatts in June 2026, of which about 9 (roughly 2%) had approval.",
-     "latestDate": "19 Nov 2026",
+     "headline": "Grid approvals paused",
+     "summary": "Approvals to switch on large data centres have been on hold since 3 Aug 2026. Environmental permits resumed in mid-November, and the Governor-elect has pledged a moratorium",
+     "latest": "The Governor-elect has pledged a moratorium on data centre approvals until the Legislature passes new protections; she takes office on 19 Jan 2027 and can replace the current directives. Approvals to energise large data centres have been paused since 3 Aug 2026, and passing the audit does not by itself restart them. She repeated the call on 19 Nov 2026 and accepted that she cannot stop sites already under construction. A Senate bill filed for the session that opens on 12 Jan 2027, reported as Senate Bill 338 with 17 senators behind it, all but one of them Republican, would from 1 Sep 2027 limit new data centres to water-saving cooling, require yearly reports of water use and refuse a grid connection to sites that fall short. It is a filed bill, not law, and it neither extends nor lifts the current pause. Texas has had two separate pauses. The pause on environmental permits for data centre projects, ordered by the outgoing Governor on 21 Sep 2026, has ended: his office gave notice on 13 Nov and the environmental regulator resumed issuing permits on 16 Nov, according to press reports. The pause on approvals to energise, which this signpost follows, has not been lifted: the grid operator has posted no notice ending it. Press headlines of 27 Nov about Texas \"lifting its freeze on 1,800 data centres\" refer to the environmental permits; 1,800 is the number of projects the pause is said to have covered, not the number cleared. Grid approvals could restart at the earliest after the audit report of 10 Dec and the utility regulator's meeting of 17 Dec, about a month before the new Governor takes office. The current directives bind only the outgoing administration, according to a law firm's note, so she can keep, change or replace them. No legal analysis has been found on whether approvals granted before 19 Jan 2027 could be withdrawn. The queue stood at about 475 gigawatts in June 2026, of which about 9 (roughly 2%) had approval.",
+     "latestDate": "27 Nov 2026 press reports",
      "source_url": "https://www.ercot.com/files/docs/2026/09/11/14-Batch-Zero-Update.pdf",
      "retrieved_on": "2026-11-20",
-     "next": "Audit report 10 Dec 2026; Legislature convenes 12 Jan 2027; new Governor 19 Jan 2027",
+     "next": "Audit report 10 Dec 2026; utility regulator's meeting 17 Dec, and whether grid approvals restart before 19 Jan; Legislature convenes 12 Jan 2027; new Governor 19 Jan 2027",
      "sources": "ERCOT large-load status updates and monthly operational overview; Public Utility Commission of Texas filings",
-     "verify": "The linked update confirms the pause and the audit date. Senate Bill 338 has now been read directly (https://capitol.texas.gov/tlodocs/90R/billtext/pdf/SB00338I.pdf): it would take effect on 1 Sep 2027, allow only water-saving cooling, require yearly water-use reports and bar a grid connection for sites that do not comply; it contains no pause. The count of 17 senators is from a press report (KCBD, 19 Nov 2026). The queue of about 474 gigawatts and about 8.9 gigawatts approved to energise in June 2026 are confirmed in the grid operator's presentation to the Texas Senate of 29 Jul 2026 and its monthly overview for June. The Governor-elect's pledge and remarks, her powers and the resumed permit reviews come from a law-firm briefing and press reports, not from primary documents.",
+     "verify": "The linked update confirms the pause and the audit date. Senate Bill 338 has now been read directly (https://capitol.texas.gov/tlodocs/90R/billtext/pdf/SB00338I.pdf): it would take effect on 1 Sep 2027, allow only water-saving cooling, require yearly water-use reports and bar a grid connection for sites that do not comply; it contains no pause. The count of 17 senators is from a press report (KCBD, 19 Nov 2026). The queue of about 474 gigawatts and about 8.9 gigawatts approved to energise in June 2026 are confirmed in the grid operator's presentation to the Texas Senate of 29 Jul 2026 and its monthly overview for June. The Governor-elect's pledge and remarks, her powers and the resumed permit reviews come from a law-firm briefing and press reports, not from primary documents. Added on 30 Nov 2026 with the owner's approval: the outgoing Governor's letter of 21 Sep 2026 ordering the environmental permit pause (https://gov.texas.gov/uploads/files/press/TCEQ_Data_Center.pdf) and the grid operator's notices page and audit update of 5 Nov were read directly; no notice lifting the pause on approvals to energise was found. The dates on which environmental permits resumed and the meaning of the 1,800 figure are from press reports (Texas Tribune, 17 Nov; Bloomberg, 19 Nov; Tom's Hardware, 27 Nov), and the point that the directives bind only the outgoing administration is from a law-firm note (18 Nov). One of the 27 Nov articles, in the Financial Times, could not be opened.",
      "history": [
       {
        "date": "2026-11-19",
@@ -103,6 +103,12 @@
        "date": "2026-11-25",
        "note": "Senate Bill 338 text and the grid operator's Senate presentation of 29 Jul 2026 read directly; reading unchanged",
        "kind": "note"
+      },
+      {
+       "date": "2026-11-27",
+       "kind": "reading",
+       "note": "Reading now separates the two pauses, with the owner's approval: environmental permits resumed in mid-November (press-reported); the pause on approvals to energise has not been lifted. Headline changed from 'Paused' to 'Grid approvals paused'",
+       "brief": "Reports of Texas lifting its data centre freeze refer to environmental permits, which resumed in mid-November; the pause on grid approvals has not been lifted"
       }
      ],
      "status_reviewed_on": "2026-11-21",
@@ -365,7 +371,7 @@
      "status": "none",
      "headline": "131 gigawatts",
      "summary": "On-site power announced or operating totals 131 gigawatts across 129 plants, on a third-party tracker. An earlier count had only about 2 gigawatts operating",
-     "latest": "A third-party tracker lists 129 on-site power plants totalling 131 gigawatts, from announced to operating, as its page stood on 30 Nov 2026; the page carries no update date. On 25 Nov 2026 the same page showed 120 plants and 129 gigawatts, and when this signpost was added it was recorded at 108 plants and 116 gigawatts. It gives no current total for capacity actually operating. An earlier report from the same tracker counted 59 data centres with about 90 gigawatts of on-site power, of which about 2 gigawatts were operating. This is not an official source.",
+     "latest": "A third-party tracker lists 129 on-site power plants totalling 131 gigawatts, from announced to operating, as its page stood on 30 Nov 2026; the page carries no update date. On 25 Nov 2026 the same page showed 120 plants and 129 gigawatts, and when this signpost was added it was recorded at 108 plants and 116 gigawatts. It gives no current total for capacity actually operating. An earlier report from the same tracker counted 59 data centres with about 90 gigawatts of on-site power, of which about 2 gigawatts were operating. This is not an official source. In Texas, the environmental regulator resumed issuing permits on 16 Nov 2026 and that day issued air permits for three gas plants serving data centres, about 3,500 megawatts combined, according to press and campaign-group reports. These are permits, not plants in operation.",
      "latestDate": "Tracker as found, 30 Nov 2026",
      "source_url": "https://cleanview.co/products/behind-the-meter-tracker",
      "retrieved_on": "2026-11-30",
@@ -387,9 +393,14 @@
        "brief": "A third-party tracker now lists 129 on-site power plants totalling 131 gigawatts, announced to operating, up from 120 and 129 five days earlier",
        "source_url": "https://cleanview.co/products/behind-the-meter-tracker",
        "retrieved_on": "2026-11-30"
+      },
+      {
+       "date": "2026-11-30",
+       "kind": "note",
+       "note": "Added, with the owner's approval, the three Texas air permits of 16 Nov 2026 for gas plants serving data centres (press-reported)"
       }
      ],
-     "verify": "The tracker's own page and its earlier report were opened directly. The tracker is a private company's product, not an official source, and the trigger is about operating capacity, which the page does not total. The trigger wording is a draft awaiting the owner's confirmation.",
+     "verify": "The tracker's own page and its earlier report were opened directly. The tracker is a private company's product, not an official source, and the trigger is about operating capacity, which the page does not total. The three Texas air permits of 16 Nov 2026 are from press and campaign-group reports (FracTracker and Public Citizen, 18 Nov; Blockspace, 24 Nov), added with the owner's approval on 30 Nov 2026; the regulator's records were not opened. The trigger wording is a draft awaiting the owner's confirmation.",
      "status_reviewed_on": "2026-11-23",
      "threshold": "Trigger: operating on-site capacity grows quickly",
      "added": "2026-11-23",
