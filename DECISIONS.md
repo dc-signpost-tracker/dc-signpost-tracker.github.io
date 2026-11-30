@@ -454,6 +454,11 @@ The owner reviewed the site as a first-time reader would and approved:
   freeze" were listed only as a press-only line under C3. A2's headline became "Grid
   approvals paused".
 
+- **Card overflow fixed (30 Nov 2026):** long readings (first seen on A2) were spilling past
+  the right edge of the card and being cut off when "Reading, trigger and sources" was open.
+  The details list and chart frames can no longer grow wider than the card; a wide table
+  scrolls sideways inside its frame on a phone. Checked on all 51 cards at seven widths.
+
 ## Open
 
 - Seven readings still need checking at their primary source (`data/followups.json`).

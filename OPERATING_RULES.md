@@ -218,3 +218,10 @@ The site itself is now the live record of the analysis.
 On the Europe, North Asia and South and Southeast Asia tabs every signpost name says where it applies: "EU-wide",
 "Europe-wide", or the country or city (for example "England's national route",
 "Powered-land prices: Frankfurt"). Keep this when adding or renaming signposts.
+
+## No raw web addresses in card text
+
+Do not paste full web addresses into `verify`, `latest`, `summary` or history notes. Name the
+document in words ("the Senate bill text", "the Governor's letter of 21 Sep 2026") and put
+the link in `source_url` or a history entry's `source_url`. Long addresses are hard to read
+on the card.
