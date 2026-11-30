@@ -445,6 +445,15 @@ The owner reviewed the site as a first-time reader would and approved:
 - **Digest day moved to Monday (30 Nov 2026):** at the owner's request the weekly digest
   now runs on Monday mornings, Singapore time (07:38), instead of Wednesdays, "for now".
 
+- **Texas pauses always go to the owner (30 Nov 2026):** any report that a pause on data
+  centre approvals or permits in Texas has been lifted, extended or widened goes under
+  "Needs your decision" in the digest, even when only press reports are available. The
+  digest must say which pause is meant: the grid operator's pause on approvals to energise
+  (A2) or the environmental regulator's permit pause (which bears on A9 On-site power).
+  The owner raised this after press headlines of 27 Nov 2026 about Texas "lifting its
+  freeze" were listed only as a press-only line under C3. A2's headline became "Grid
+  approvals paused".
+
 ## Open
 
 - Seven readings still need checking at their primary source (`data/followups.json`).

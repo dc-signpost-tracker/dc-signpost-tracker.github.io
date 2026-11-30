@@ -34,6 +34,12 @@ that matter most are statements and measures from the Governor-elect, other inco
 Democratic office-holders and the Texas Legislature that would extend, widen or lift
 the pause on data centre approvals. Search for those by name every time.
 
+Texas has two separate pauses: the grid operator's pause on approvals to energise large
+data centres (A2) and the environmental regulator's pause on permits, which ended in
+mid-November 2026 (it bears on A9). Any report that either has been lifted, extended or
+widened goes in group A of the digest, even when only press reports are available, and the
+digest says which pause is meant (owner, 30 Nov 2026).
+
 ## What a reading is
 
 Each signpost in `data/signposts.json` has `latest` (plain-language reading),
