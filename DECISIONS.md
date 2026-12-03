@@ -476,7 +476,10 @@ The owner reviewed the site as a first-time reader would and approved:
   rules for keeping them in step with the readings are in `OPERATING_RULES.md`. Later the same
   day the owner asked that the orbit idea link to no region, constraint or signpost, and that
   the labels be neutral: "Time-sensitive" for Texas and Spain (replacing "Write now") and
-  "Thematic" for the orbit idea (replacing "Explainer").
+  "Thematic" for the orbit idea (replacing "Explainer"). He then asked that the links to
+  region-and-constraint pairs and signposts be de-emphasised, as reference only, so the dash
+  lists lead: of three options he chose small grey lines under the summary (no white box,
+  small outline chips, small grey signpost circles with names).
 
 ## Open
 
