@@ -473,7 +473,10 @@ The owner reviewed the site as a first-time reader would and approved:
   ideas, chosen by the owner: Texas (the race to approve before 19 Jan 2027), Spain's decree
   (whether Europe's first binding rules survive) and data centres in orbit (why the hype
   outruns the physics, and what would accelerate it). Ideas live in `data/ideas.json`; the
-  rules for keeping them in step with the readings are in `OPERATING_RULES.md`.
+  rules for keeping them in step with the readings are in `OPERATING_RULES.md`. Later the same
+  day the owner asked that the orbit idea link to no region, constraint or signpost, and that
+  the labels be neutral: "Time-sensitive" for Texas and Spain (replacing "Write now") and
+  "Thematic" for the orbit idea (replacing "Explainer").
 
 ## Open
 

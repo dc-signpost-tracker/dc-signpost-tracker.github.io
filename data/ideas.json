@@ -1,14 +1,23 @@
 {
- "about": "Research ideas shown in the pop-up window on the landing page. Each idea is a working outline for a possible deeper note, tied to the signposts it grows out of. The owner decides which ideas are listed. 'calls' and 'signposts' use the current letters in data/signposts.json; names, regions and constraints are looked up from there, so update the letters here if signposts are relettered. Every point must agree with the readings on the linked signposts or be marked as press-reported.",
+ "about": "Research ideas shown in the pop-up window on the landing page. Each idea is a working outline for a possible deeper note, tied to the signposts it grows out of. The owner decides which ideas are listed. 'calls' and 'signposts' use the current letters in data/signposts.json; names, regions and constraints are looked up from there, so update the letters here if signposts are relettered. An idea that is not tied to any call or signpost leaves both lists empty and the window shows no links for it. Every point must agree with the readings on the linked signposts or be marked as press-reported.",
  "updated_on": "2026-12-03",
  "ideas": [
   {
    "id": "texas",
-   "tag": "Write now",
+   "tag": "Time-sensitive",
    "title": "Texas: the race to approve before 19 January",
    "bottom_line": "A restart of grid approvals before the handover would lift near-term supply, but the 2027–28 pipeline stays hostage to the incoming Governor and the Legislature.",
-   "calls": ["A", "B"],
-   "signposts": ["A2", "A7", "A9", "B1", "B5"],
+   "calls": [
+    "A",
+    "B"
+   ],
+   "signposts": [
+    "A2",
+    "A7",
+    "A9",
+    "B1",
+    "B5"
+   ],
    "sections": [
     {
      "h": "What happened",
@@ -62,11 +71,21 @@
   },
   {
    "id": "spain",
-   "tag": "Write now",
+   "tag": "Time-sensitive",
    "title": "Spain: Europe's first binding rules, and whether they survive",
    "bottom_line": "The rules are law but politically fragile. The precedent for the rest of Europe matters more than Spain's own pipeline.",
-   "calls": ["D", "E", "F"],
-   "signposts": ["D3", "E3", "D2", "E1", "F2"],
+   "calls": [
+    "D",
+    "E",
+    "F"
+   ],
+   "signposts": [
+    "D3",
+    "E3",
+    "D2",
+    "E1",
+    "F2"
+   ],
    "sections": [
     {
      "h": "What the decree requires",
@@ -112,13 +131,11 @@
   },
   {
    "id": "orbit",
-   "tag": "Explainer",
+   "tag": "Thematic",
    "title": "Data centres in orbit: why the hype outruns the physics",
    "bottom_line": "Plans to put computing in orbit confirm that constraints on the ground bind. They do not relieve them this decade.",
-   "all_regions": true,
    "calls": [],
-   "signposts": ["A9"],
-   "signpost_note": "Closest existing signpost: both are ways around the grid. No signpost of its own yet; a watch item for the ratings beyond 2030 is proposed.",
+   "signposts": [],
    "sections": [
     {
      "h": "The news",

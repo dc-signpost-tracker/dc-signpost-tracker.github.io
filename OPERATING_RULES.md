@@ -107,11 +107,15 @@ that opens a pop-up window listing possible deeper notes that grow out of the si
   current letters. The site looks up the region, constraint and signpost names from
   `data/signposts.json`. **If signposts are relettered, update the letters here in the
   same commit.** An idea that spans every region sets `all_regions` instead of `calls`.
+  An idea the owner does not want tied to anything (the orbit idea) leaves both lists
+  empty, and the window shows no links for it.
 - Every point must agree with the reading on a linked signpost, or end with
   "(press-reported)" or "(unconfirmed)". When a linked signpost's `latest` changes in a
   way that makes a point wrong or out of date, correct the point in the same commit (a
   group B change) and say so in the digest. Never state a conclusion the readings do not
   support; an idea is an outline of questions, not a finding.
+- Each idea carries a neutral label (`tag`), such as "Time-sensitive" or "Thematic". Labels
+  that reveal a writing plan ("Write now") are not used (owner, 3 Dec 2026).
 - Points are short dash-list lines in plain English with acronyms spelled out. No author,
   employer, office or broker is named.
 
