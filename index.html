@@ -285,6 +285,11 @@ footer{margin-top:40px;color:var(--muted);font-size:13px;max-width:70ch}
 .bl b{display:inline;font-size:16px;margin:0 6px 0 0}
 .back{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:600;color:var(--accent);margin-bottom:12px}
 .back:hover,.back:focus-visible{text-decoration:underline}
+/* banner signpost markers are buttons that jump to the card below */
+button.sq-go{font-family:inherit;padding:0;margin:0;cursor:pointer;appearance:none;-webkit-appearance:none;line-height:1;transition:transform .12s ease,box-shadow .12s ease}
+button.sq-go:hover{transform:translateY(-1px);box-shadow:0 2px 6px rgba(17,28,43,.22)}
+button.sq-go:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.sp{scroll-margin-top:14px}
 .sp.flash{box-shadow:0 0 0 3px var(--accent),0 6px 18px rgba(17,28,43,.12)}
 .sp-link{all:unset;cursor:pointer;font-style:italic;text-decoration:underline;text-decoration-color:color-mix(in srgb,var(--on-head) 50%,transparent);text-underline-offset:2px}
 .sp-link:hover,.sp-link:focus-visible{color:#fff}
@@ -719,7 +724,7 @@ function renderBoard(){
         <div><h2>${esc(c.tab || c.region)}</h2><div class="con">${esc(c.constraint)} | ${esc(bandText(c))}</div>
           ${t.review ? `<span class="flag"><span aria-hidden="true">!</span> Rating under review</span>` : ""}</div>
         <div>${shiftHTML(c)}</div>
-        <div><div class="b-lab">${t.text}</div><div class="tally" role="img" aria-label="${t.text}">${t.signals.map((x, i) => `<span class="sq ${x === "none" ? "" : x}">${esc(c.sps[i].id)}</span>`).join("")}</div>
+        <div><div class="b-lab">${t.text}</div><div class="tally" role="group" aria-label="${t.text}. Select a signpost to jump to its card">${t.signals.map((x, i) => `<button type="button" class="sq sq-go ${x === "none" ? "" : x}" data-sp="${esc(c.sps[i].id)}" title="Go to ${esc(c.sps[i].id + " " + c.sps[i].name)}" aria-label="Go to ${esc(c.sps[i].id + " " + c.sps[i].name)}">${esc(c.sps[i].id)}</button>`).join("")}</div>
           <div class="key"><span><i class="tightening"></i>tightening</span><span><i class="easing"></i>easing</span><span><i></i>no signal yet</span></div></div>
         <div class="b-next">${nx ? `${tileHTML(nx)}<div><small>Next catalyst${plainDate(nx) ? "" : " · " + esc(nx.label)}</small>${when ? `<div class="when">${when}</div>` : ""}<p>${esc(nx.text)}</p></div>` : `<small>No dated catalyst</small>`}</div>
       </div>
@@ -766,6 +771,7 @@ function calendarFor(c){
 el("board").addEventListener("click", ev => {
   const tab = ev.target.closest(".tab"); if (tab) return selectCall(tab.dataset.id, true);
   const l = ev.target.closest(".sp-link"); if (l) flashCard(l.dataset.sp);
+  const g = ev.target.closest(".sq-go"); if (g) flashCard(g.dataset.sp, "start");
 });
 /* chart read-out: hover, tap or focus a column to see its figures */
 function chartRead(ev){
@@ -774,9 +780,9 @@ function chartRead(ev){
   c.querySelector(".c-read").textContent = h.dataset.r;
 }
 ["pointerover", "focusin", "click"].forEach(t => el("board").addEventListener(t, chartRead));
-function flashCard(id){
+function flashCard(id, block){
   const card = document.getElementById("sp-" + id); if (!card) return;
-  card.scrollIntoView({behavior:"smooth", block:"center"});
+  card.scrollIntoView({behavior:"smooth", block: block || "center"});
   card.classList.add("flash"); setTimeout(() => card.classList.remove("flash"), 1600);
 }
 el("back").addEventListener("click", () => { try { history.pushState(null, "", location.pathname + location.search); } catch (e) {} route(); window.scrollTo(0, 0); });

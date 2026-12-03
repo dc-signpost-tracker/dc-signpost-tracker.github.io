@@ -459,6 +459,10 @@ The owner reviewed the site as a first-time reader would and approved:
   The details list and chart frames can no longer grow wider than the card; a wide table
   scrolls sideways inside its frame on a phone. Checked on all 51 cards at seven widths.
 
+- **Banner markers jump to cards (3 Dec 2026):** at the owner's request, each signpost
+  marker in a call's banner (A1, A2 and so on) is now a button that scrolls the page to the
+  top of that signpost's card and briefly highlights it.
+
 ## Open
 
 - Seven readings still need checking at their primary source (`data/followups.json`).
