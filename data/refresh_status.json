@@ -1,5 +1,5 @@
 {
- "run_on": "2026-12-02",
+ "run_on": "2026-12-03",
  "feeds": {
   "federal_register_ferc_large_load": {
    "state": "ok",
@@ -18,8 +18,8 @@
   },
   "boe_daily_summary": {
    "state": "ok",
-   "found": 0,
-   "new": 0
+   "found": 1,
+   "new": 1
   }
  }
 }
