@@ -463,6 +463,18 @@ The owner reviewed the site as a first-time reader would and approved:
   marker in a call's banner (A1, A2 and so on) is now a button that scrolls the page to the
   top of that signpost's card and briefly highlights it.
 
+- **Research ideas window (3 Dec 2026):** the owner asked for a quiet light-bulb button on
+  the landing page that opens a pop-up window of research ideas arising from the signposts.
+  Shown three placements, he chose the middle right of the header, level with "Last
+  refreshed". Shown three pop-up layouts, he chose "list and detail": ideas listed on the
+  left, one shown in full on the right (on a phone the list becomes a row to swipe). Each
+  idea shows its region-and-constraint pairs and its signposts, which open the matching tab
+  or card when clicked, then its outline as dash lists in titled boxes. The first three
+  ideas, chosen by the owner: Texas (the race to approve before 19 Jan 2027), Spain's decree
+  (whether Europe's first binding rules survive) and data centres in orbit (why the hype
+  outruns the physics, and what would accelerate it). Ideas live in `data/ideas.json`; the
+  rules for keeping them in step with the readings are in `OPERATING_RULES.md`.
+
 ## Open
 
 - Seven readings still need checking at their primary source (`data/followups.json`).

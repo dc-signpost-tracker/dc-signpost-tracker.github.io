@@ -473,6 +473,63 @@ html,body{overflow-x:clip}
 .c-tbl .t-good{color:#2E7D32}.c-tbl .t-warn{color:#C2571A}.c-tbl .t-bad{color:var(--bad)}
 .c-cap{font-size:12px;color:var(--muted);line-height:1.4}
 .c-src{font-size:11px;color:var(--muted);font-style:italic;line-height:1.35}
+
+/* ---- research ideas: a quiet button in the landing header (level with "Last refreshed", right) and a pop-up window (owner, 3 Dec 2026) ---- */
+.hero .meta{align-items:center}
+.idea-btn{all:unset;box-sizing:border-box;cursor:pointer;display:none;align-items:center;gap:7px;margin-left:auto;color:#BFEDEF;font-size:12.5px;font-weight:600;font-style:normal;border:1px solid rgba(159,227,230,.45);border-radius:999px;padding:5px 12px 5px 9px;background:rgba(15,27,61,.35);white-space:nowrap}
+.on-home .idea-btn.ready{display:inline-flex}
+.idea-btn:hover,.idea-btn:focus-visible{background:rgba(127,214,219,.18);border-color:#7FD6DB;color:#fff}
+.idea-btn svg{width:16px;height:16px}
+.idea-btn i{font-style:normal;background:#7FD6DB;color:#12224B;font-size:10.5px;font-weight:800;border-radius:999px;padding:1px 6px}
+dialog.ideas{border:0;padding:0;background:var(--bg);color:var(--ink);border-radius:16px;width:min(1120px,calc(100vw - 48px));max-height:calc(100vh - 48px);box-shadow:0 24px 70px rgba(5,10,30,.45);overflow:hidden;font-family:var(--font)}
+dialog.ideas[open]{display:flex;flex-direction:column}
+dialog.ideas::backdrop{background:rgba(10,16,34,.58)}
+.i-head{background:linear-gradient(120deg,#151B3D 0%,#1C2A5A 55%,#0F5560 100%);color:#fff;padding:16px 22px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex:none}
+.i-head .t{display:flex;gap:12px;align-items:center}.i-head .t svg{width:26px;height:26px;color:#7FD6DB;flex:none}
+.i-head h2{font-size:20px;color:#fff}.i-head p{font-size:13px;color:#C9D0EA}
+.i-x{all:unset;cursor:pointer;font-size:26px;line-height:1;color:#C9D0EA;padding:2px 8px;border-radius:8px}
+.i-x:hover,.i-x:focus-visible{color:#fff;background:rgba(255,255,255,.12)}
+.i-body{flex:1 1 auto;min-height:0;padding:20px 22px 6px;display:grid;grid-template-columns:270px minmax(0,1fr);gap:22px;overflow:auto;align-items:start}
+.i-nav{display:grid;gap:8px;position:sticky;top:0}
+.i-nv{all:unset;box-sizing:border-box;cursor:pointer;display:block;background:var(--surface);border-radius:12px;padding:11px 14px;border:2px solid transparent;font-size:13.5px;line-height:1.3;box-shadow:0 1px 2px rgba(17,28,43,.06)}
+.i-nv b{display:block;margin-top:5px;font-weight:700}
+.i-nv:hover,.i-nv:focus-visible{border-color:var(--rule)}
+.i-nv[aria-selected="true"]{border-color:var(--head)}
+:root[data-theme="dark"] .i-nv[aria-selected="true"]{border-color:var(--accent)}
+.i-tag{display:inline-block;font-size:11px;font-weight:700;color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:1px 8px;line-height:1.5}
+.i-art h3{font-size:20px;font-weight:800;letter-spacing:-.01em;line-height:1.2}
+.i-bl{font-size:14.5px;color:var(--muted);line-height:1.45;margin-top:5px;padding-bottom:12px;border-bottom:1px solid var(--rule)}
+.i-rel{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 28px;background:var(--surface);border-radius:12px;padding:13px 16px;margin:14px 0;box-shadow:0 1px 2px rgba(17,28,43,.06)}
+.i-rel .lb{font-size:11.5px;font-weight:600;color:var(--muted);margin-bottom:6px}
+.i-row{display:flex;flex-wrap:wrap;gap:7px 8px;align-items:center}
+.i-pair{all:unset;box-sizing:border-box;cursor:pointer;display:inline-flex;align-items:center;gap:6px;font-size:12.5px;border-radius:7px;padding:4px 9px;border:1.5px solid var(--pers);background:var(--pers-bg);color:var(--pers);white-space:nowrap}
+.i-pair b{font-weight:700;display:inline-flex;align-items:center;gap:4px}
+.i-pair.Easing{border-color:var(--ease);background:var(--ease-bg);color:var(--ease)}.i-pair.Intensifying{border-color:var(--int);background:var(--int-bg);color:var(--int)}
+.i-pair.all{cursor:default}
+button.i-pair:hover,button.i-pair:focus-visible,.i-sp:hover,.i-sp:focus-visible{box-shadow:0 2px 8px rgba(17,28,43,.16)}
+.i-sp{all:unset;box-sizing:border-box;cursor:pointer;display:inline-flex;align-items:center;gap:6px;font-size:12.5px;color:var(--ink);border-radius:999px;padding:2px 10px 2px 2px;background:var(--none-bg)}
+.i-sp .sp-id{width:26px;height:26px;font-size:11px;font-style:normal}
+.i-note{font-size:12px;color:var(--muted);font-style:italic;margin-top:8px;line-height:1.4}
+.i-secs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.i-sec{margin:0;background:var(--surface);border-radius:12px;padding:12px 16px 13px;border-left:4px solid var(--accent-on-head);box-shadow:0 1px 2px rgba(17,28,43,.06)}
+.i-sec h4{margin:0 0 6px;font-size:13.5px;font-weight:700}
+.i-sec ul{list-style:none;margin:0;padding:0;display:grid;gap:5px}
+.i-sec li{position:relative;padding-left:16px;font-size:13px;line-height:1.4}
+.i-sec li::before{content:"";position:absolute;left:1px;top:.62em;width:8px;height:1.6px;background:var(--accent)}
+.i-sec li .pr{color:var(--muted);font-style:italic}
+.i-foot{flex:none;padding:10px 22px 14px;font-size:12px;color:var(--muted);font-style:italic;line-height:1.4}
+@media (max-width:759px){
+  .hero .meta{flex-wrap:nowrap;justify-content:space-between}
+  dialog.ideas{width:100vw;max-width:100vw;max-height:100dvh;height:100dvh;border-radius:0;margin:0}
+  .i-head{padding:13px 16px}.i-head h2{font-size:18px}.i-head p{font-size:12px}
+  .i-body{display:block;padding:14px 14px 4px}
+  .i-nav{position:static;margin-bottom:14px;grid-auto-flow:column;grid-auto-columns:minmax(200px,78%);overflow-x:auto;padding-bottom:4px;scroll-snap-type:x proximity}
+  .i-nv{scroll-snap-align:start}
+  .i-rel{grid-template-columns:minmax(0,1fr)}
+  .i-secs{grid-template-columns:minmax(0,1fr)}
+  .i-art h3{font-size:18px}
+  .i-foot{padding:8px 14px 12px}
+}
 </style>
 </head>
 <body>
@@ -482,10 +539,17 @@ html,body{overflow-x:clip}
     <p class="tagline">The outlook for physical constraint severity in select regions till 2030 and beyond, tested against 51 signposts</p>
     <div class="meta">
       <span id="asof"></span>
+      <button class="idea-btn" id="ideabtn" type="button" aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.800c.7.6 1.100 1.300 1.100 2.200h5c0-.9.4-1.600 1.100-2.200A6 6 0 0 0 12 3z"/></svg>Research ideas<i id="ideacount"></i></button>
     </div>
     <p class="insight" id="insight" hidden></p>
     <div id="loaderr"></div>
   </header>
+
+  <dialog class="ideas" id="ideas" aria-labelledby="ideas-h">
+    <div class="i-head"><div class="t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.800c.7.6 1.100 1.300 1.100 2.200h5c0-.9.4-1.600 1.100-2.200A6 6 0 0 0 12 3z"/></svg><div><h2 id="ideas-h">Research ideas</h2><p>Topics for a deeper note, arising from the signposts we track</p></div></div><button class="i-x" id="ideasx" type="button" aria-label="Close">×</button></div>
+    <div class="i-body"><div class="i-nav" id="ideanav" role="tablist" aria-label="Ideas"></div><article class="i-art" id="ideaart" role="tabpanel"></article></div>
+    <p class="i-foot" id="ideafoot"></p>
+  </dialog>
 
   <section id="home" aria-label="Overview" hidden></section>
 
@@ -873,11 +937,48 @@ function openCall(id, sp){
   if (sp) setTimeout(() => flashCard(sp), 120);
 }
 
+/* ---------- research ideas (pop-up window on the landing page) ----------
+   data/ideas.json lists the ideas; region, constraint and signpost names are looked up from the signposts,
+   so the window always shows which region-and-constraint pairs and which signposts an idea relates to. */
+let IDEAS = [], ideaAt = 0;
+const spFind = (id) => { for (const c of CALLS) { const sp = c.sps.find(s => s.id === id); if (sp) return {c, sp}; } return null; };
+const prMark = (t) => esc(t).replace(/\((press-reported|unconfirmed)\)/g, '<span class="pr">($1)</span>');
+function ideaHTML(i){
+  const pairs = i.all_regions
+    ? `<span class="i-pair all">All regions <b>Power, water and land</b></span>`
+    : (i.calls || []).map(id => CALLS.find(c => c.id === id)).filter(Boolean).map(c => `<button class="i-pair ${esc(c.dir)}" type="button" data-call="${esc(c.id)}" title="Open ${esc(c.tab || c.region)} ${esc(c.constraint)}">${flagsFor(c.region)}${esc(c.tab || c.region)} <b>${conIcon(c.constraint)}${esc(c.constraint)}</b></button>`).join("");
+  const sps = (i.signposts || []).map(spFind).filter(Boolean).map(({c, sp}) => `<button class="i-sp" type="button" data-call="${esc(c.id)}" data-sp="${esc(sp.id)}" title="Open ${esc(sp.id)} in ${esc(c.tab || c.region)} ${esc(c.constraint)}"><i class="sp-id">${esc(sp.id)}</i>${esc(sp.name)}</button>`).join("");
+  return `<span class="i-tag">${esc(i.tag || "Idea")}</span><h3>${esc(i.title)}</h3><p class="i-bl">${esc(i.bottom_line)}</p>
+    <div class="i-rel"><div><div class="lb">Region and constraint</div><div class="i-row">${pairs}</div></div>
+    <div><div class="lb">Signposts</div><div class="i-row">${sps}</div>${i.signpost_note ? `<p class="i-note">${esc(i.signpost_note)}</p>` : ""}</div></div>
+    <div class="i-secs">${(i.sections || []).map(s => `<section class="i-sec"><h4>${esc(s.h)}</h4><ul>${s.points.map(p => `<li>${prMark(p)}</li>`).join("")}</ul></section>`).join("")}</div>`;
+}
+function showIdea(k){
+  ideaAt = k;
+  el("ideanav").innerHTML = IDEAS.map((i, n) => `<button class="i-nv" type="button" role="tab" aria-selected="${n === k}" data-idea="${n}"><span class="i-tag">${esc(i.tag || "Idea")}</span><b>${esc(i.title)}</b></button>`).join("");
+  el("ideaart").innerHTML = ideaHTML(IDEAS[k]);
+  el("ideaart").parentElement.scrollTop = 0;
+}
+function setIdeas(d){
+  IDEAS = (d && d.ideas) || [];
+  if (!IDEAS.length || typeof el("ideas").showModal !== "function") return;
+  el("ideacount").textContent = IDEAS.length;
+  el("ideafoot").textContent = d.caveat || "";
+  el("ideabtn").classList.add("ready");
+}
+el("ideabtn").addEventListener("click", () => { showIdea(ideaAt); el("ideas").showModal(); });
+el("ideasx").addEventListener("click", () => el("ideas").close());
+el("ideas").addEventListener("click", ev => {
+  if (ev.target === el("ideas")) { el("ideas").close(); return; }   /* a click on the dimmed backdrop closes the window */
+  const nv = ev.target.closest("[data-idea]"); if (nv) { showIdea(+nv.dataset.idea); el("ideanav").querySelector('[aria-selected="true"]').focus(); return; }
+  const b = ev.target.closest("[data-call]"); if (b) { el("ideas").close(); openCall(b.dataset.call, b.dataset.sp); }
+});
+
 async function load(){
   if (window.__DATA__) return window.__DATA__;
   const get = (f) => fetch("data/" + f, {cache:"no-cache"}).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
-  const [signposts, calendar, heatmap, series] = await Promise.all([get("signposts.json"), get("calendar.json"), get("heatmap.json"), get("series.json").catch(() => ({series:{}}))]);
-  return {signposts, calendar, heatmap, series};
+  const [signposts, calendar, heatmap, series, ideas] = await Promise.all([get("signposts.json"), get("calendar.json"), get("heatmap.json"), get("series.json").catch(() => ({series:{}})), get("ideas.json").catch(() => ({ideas:[]}))]);
+  return {signposts, calendar, heatmap, series, ideas};
 }
 load().then(d => {
   CALLS = d.signposts.calls.slice().sort((x, y) => x.id < y.id ? -1 : 1); EVENTS = d.calendar.events;
@@ -886,6 +987,7 @@ load().then(d => {
   el("asof").innerHTML = d.signposts.last_refreshed
     ? `Last refreshed <b>${esc(fmt(d.signposts.last_refreshed))}</b>`
     : `<b>Not yet refreshed</b> from primary sources`;
+  setIdeas(d.ideas);
   route();
 }).catch(() => {
   el("loaderr").innerHTML = `<p class="load-err">The data files could not be loaded. If you opened this file directly from a folder, open preview.html instead.</p>`;

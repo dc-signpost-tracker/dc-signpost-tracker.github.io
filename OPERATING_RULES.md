@@ -95,6 +95,26 @@ reliability assessment, or a reactor restart), the digest:
 A figure found only in the press is not added to a chart; list it in the digest as
 group C. Never estimate a point or read one off a picture of a chart.
 
+## Research ideas (`data/ideas.json`)
+
+The landing page has a "Research ideas" button (light bulb, level with "Last refreshed")
+that opens a pop-up window listing possible deeper notes that grow out of the signposts.
+
+- **The owner decides which ideas are listed.** Never add, remove or retitle an idea on
+  your own. The digest may propose a new idea, or propose retiring one, under "Needs your
+  decision".
+- Each idea names the calls (`calls`) and signposts (`signposts`) it relates to, by their
+  current letters. The site looks up the region, constraint and signpost names from
+  `data/signposts.json`. **If signposts are relettered, update the letters here in the
+  same commit.** An idea that spans every region sets `all_regions` instead of `calls`.
+- Every point must agree with the reading on a linked signpost, or end with
+  "(press-reported)" or "(unconfirmed)". When a linked signpost's `latest` changes in a
+  way that makes a point wrong or out of date, correct the point in the same commit (a
+  group B change) and say so in the digest. Never state a conclusion the readings do not
+  support; an idea is an outline of questions, not a finding.
+- Points are short dash-list lines in plain English with acronyms spelled out. No author,
+  employer, office or broker is named.
+
 ## Owner-approved wording
 
 `insight` (the "The picture today" paragraph), `coverage_note` (the line under "What we currently track") and

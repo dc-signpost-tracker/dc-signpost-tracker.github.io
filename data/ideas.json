@@ -1,0 +1,164 @@
+{
+ "about": "Research ideas shown in the pop-up window on the landing page. Each idea is a working outline for a possible deeper note, tied to the signposts it grows out of. The owner decides which ideas are listed. 'calls' and 'signposts' use the current letters in data/signposts.json; names, regions and constraints are looked up from there, so update the letters here if signposts are relettered. Every point must agree with the readings on the linked signposts or be marked as press-reported.",
+ "updated_on": "2026-12-03",
+ "ideas": [
+  {
+   "id": "texas",
+   "tag": "Write now",
+   "title": "Texas: the race to approve before 19 January",
+   "bottom_line": "A restart of grid approvals before the handover would lift near-term supply, but the 2027–28 pipeline stays hostage to the incoming Governor and the Legislature.",
+   "calls": ["A", "B"],
+   "signposts": ["A2", "A7", "A9", "B1", "B5"],
+   "sections": [
+    {
+     "h": "What happened",
+     "points": [
+      "Approvals to energise large data centres have been paused since 3 Aug 2026 and have not restarted",
+      "The separate pause on environmental permits ended in mid-November (press-reported)",
+      "The Governor-elect has pledged a moratorium until the Legislature passes new protections"
+     ]
+    },
+    {
+     "h": "Can approvals be reversed?",
+     "points": [
+      "The current directives bind only the outgoing administration, a law firm's note says; she can keep, change or replace them",
+      "She has accepted that she cannot stop sites already under construction",
+      "Open question: no legal analysis found on whether approvals granted before 19 Jan 2027 could be withdrawn"
+     ]
+    },
+    {
+     "h": "What the Legislature could add",
+     "points": [
+      "A Senate bill would tie a grid connection to water-saving cooling from 1 Sep 2027",
+      "A House bill would pause permits and new connections for large sites for two years",
+      "Both are filed bills, not law"
+     ]
+    },
+    {
+     "h": "The leak: on-site power",
+     "points": [
+      "Air permits for three gas plants serving data centres, about 3,500 megawatts, were issued on 16 Nov 2026 (press-reported)",
+      "Does the grid pause delay demand, or push it off the grid?"
+     ]
+    },
+    {
+     "h": "Dates to watch",
+     "points": [
+      "10 Dec 2026: audit report on the pause",
+      "17 Dec 2026: utility regulator expected to meet (unconfirmed)",
+      "12 Jan 2027: Legislature convenes",
+      "19 Jan 2027: new Governor takes office"
+     ]
+    },
+    {
+     "h": "Read-across",
+     "points": [
+      "North America Power: does the 2026–30 Severe rating get worse before it eases?",
+      "North America Water: the same bills carry the first hard water limits in Texas",
+      "Siting: Texas against the mid-Atlantic grid"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spain",
+   "tag": "Write now",
+   "title": "Spain: Europe's first binding rules, and whether they survive",
+   "bottom_line": "The rules are law but politically fragile. The precedent for the rest of Europe matters more than Spain's own pipeline.",
+   "calls": ["D", "E", "F"],
+   "signposts": ["D3", "E3", "D2", "E1", "F2"],
+   "sections": [
+    {
+     "h": "What the decree requires",
+     "points": [
+      "In force since 22 Nov 2026 for sites of 10 megawatts or more that are not yet connected",
+      "In every hour, 80% of electricity backed by renewable power generated in that hour",
+      "80% of consumption from self-generation or long-term contracts with new renewable or storage plants",
+      "Top class for water use; easier five-year route for sites that can cut demand to zero on call"
+     ]
+    },
+    {
+     "h": "Three ways it dies or survives",
+     "points": [
+      "Repeal: the party that pledged it came first on 29 Nov 2026; no government formed yet (press-reported)",
+      "Court: immediate suspension refused; ruling on suspension expected before 22 Feb 2027 (press-reported)",
+      "Inertia: until either happens the decree is law and its deadlines keep running"
+     ]
+    },
+    {
+     "h": "Who is caught in between",
+     "points": [
+      "Pending applications are refused after three months, about 22 Feb 2027",
+      "Permit-holders have six months, to about 22 May 2027, to show they comply",
+      "Either can withdraw within six months without losing deposits"
+     ]
+    },
+    {
+     "h": "Template or one-off?",
+     "points": [
+      "The European Union's consultation on minimum standards closes 14 Dec 2026; proposal due second quarter 2027",
+      "Norway stopped new grid reservations on 9 Nov 2026, until 1 Aug 2027 at the latest",
+      "Pulling the other way: the European Union's proposed 12-month cap on permitting"
+     ]
+    },
+    {
+     "h": "Read-across",
+     "points": [
+      "Europe Power and Europe Water: the only two signposts that have turned so far",
+      "Where displaced capacity goes: France, the Nordics, elsewhere in southern Europe"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "orbit",
+   "tag": "Explainer",
+   "title": "Data centres in orbit: why the hype outruns the physics",
+   "bottom_line": "Plans to put computing in orbit confirm that constraints on the ground bind. They do not relieve them this decade.",
+   "all_regions": true,
+   "calls": [],
+   "signposts": ["A9"],
+   "signpost_note": "Closest existing signpost: both are ways around the grid. No signpost of its own yet; a watch item for the ratings beyond 2030 is proposed.",
+   "sections": [
+    {
+     "h": "The news",
+     "points": [
+      "25 Nov 2026: the United States communications regulator conditionally approved up to 1 million SpaceX data centre satellites (press-reported)",
+      "1 Dec 2026: Nvidia unveiled a rack of 72 graphics processors designed with SpaceX for orbit, with launch planned for 2027 (press-reported)"
+     ]
+    },
+    {
+     "h": "Why it is far-fetched today",
+     "points": [
+      "Timing: the licence requires the first satellite only by November 2033 and runs to 2040",
+      "Scale: early hardware is small against the tens of gigawatts being added on the ground",
+      "Constraints are swapped, not removed: launch cadence, cooling by radiator, radiation, debris",
+      "Approval is partial: debris plans for higher orbits are not yet cleared",
+      "Fit: suits batch training better than fast-response services near cities",
+      "Geography: one United States operator; data-sovereignty rules keep computing onshore elsewhere"
+     ]
+    },
+    {
+     "h": "Signposts that would accelerate it",
+     "points": [
+      "Routine, fully reusable heavy launch, and launch cost falling by an order of magnitude",
+      "A first orbital cluster above 100 megawatts",
+      "A large cloud company signing for orbital capacity in place of a site on the ground",
+      "Heat rejection shown at megawatt scale; chips surviving two to three years in orbit",
+      "Debt financing or insurance on normal terms",
+      "The regulator clearing the higher orbits, and legal challenges resolved",
+      "A second operator committing capital"
+     ]
+    },
+    {
+     "h": "What it means for the ratings",
+     "points": [
+      "No 2026–30 rating is touched",
+      "At most a small, uncertain valve on the ratings beyond 2030, mainly North America Power"
+     ]
+    }
+   ]
+  }
+ ],
+ "caveat": "Working outlines for discussion, not conclusions. Points follow the readings on the linked signposts; those marked press-reported are still to be verified against the primary source."
+}
