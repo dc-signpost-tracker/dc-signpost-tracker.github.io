@@ -25,11 +25,11 @@
      "status": "none",
      "headline": "6,831 megawatts short",
      "summary": "Reserve margin 14.7% against a 20.0% target at the last auction",
-     "latest": "Shortfall 6,831 megawatts against the reliability requirement; total reserve margin 14.7% against a 20.0% target. 525 megawatts of new generation and uprates cleared. Price at the cap of $325 per megawatt-day; $555 simulated without the cap.",
+     "latest": "Shortfall 6,831 megawatts against the reliability requirement; total reserve margin 14.7% against a 20.0% target. 525 megawatts of new generation and uprates cleared. Price at the cap of $325 per megawatt-day; $555 simulated without the cap. The date of the next auction could move: consumer advocates from eight states asked PJM's board on 18 Nov 2026 to seek a postponement of the auction window of 9 to 15 Dec; press reports say the board declined on 25 Nov and that the advocates filed a complaint with the federal regulator on 27 Nov, asking it to act by 8 Dec. No order had been reported by 2 Dec, so the auction is still due to open on 9 Dec.",
      "latestDate": "2028/29 auction, 14 Jul 2026",
      "source_url": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2028-2029/2028-2029-bra-results-report.pdf",
      "retrieved_on": "2026-11-20",
-     "next": "Auction opens 9 Dec; results 22 Dec 2026",
+     "next": "Auction opens 9 Dec unless the federal regulator postpones it; results 22 Dec 2026",
      "sources": "PJM auction results and planning parameters; Monitoring Analytics (independent market monitor); Utility Dive",
      "gauge": {
       "label": "Procured reserve margin",
@@ -65,6 +65,14 @@
        "price_usd_mw_day": 325.0,
        "uncapped_price_usd_mw_day": 554.72,
        "source_url": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2028-2029/2028-2029-bra-results-report.pdf"
+      },
+      {
+       "date": "2026-11-27",
+       "kind": "reading",
+       "note": "Request to postpone the 2029/30 auction added with the owner's approval: advocates' letter of 18 Nov read directly; board's refusal and the complaint to the federal regulator are press-reported",
+       "brief": "Consumer advocates asked the federal regulator to postpone PJM's December auction, press reports say; no order yet, so it still opens on 9 Dec",
+       "source_url": "https://www.pjm.com/-/media/DotCom/about-pjm/who-we-are/public-disclosures/2026/20261119-several-consumer-advocates-letter-pjm-board-urging-postponement-upcoming-bra.pdf",
+       "retrieved_on": "2026-12-03"
       }
      ],
      "status_reviewed_on": "2026-11-20",
@@ -73,7 +81,8 @@
      "delta": {
       "dir": "up",
       "text": "from 6,516 at the 2027/28 auction"
-     }
+     },
+     "verify": "The advocates' letter of 18 Nov 2026 was read directly; the board's reply, the complaint of 27 Nov and the absence of an order are from press reports (Utility Dive and others). Added with the owner's approval on 3 Dec 2026."
     },
     {
      "id": "A2",
@@ -85,13 +94,13 @@
      "status": "none",
      "headline": "Grid approvals paused",
      "summary": "Approvals to switch on large data centres have been on hold since 3 Aug 2026. Environmental permits resumed in mid-November, and the Governor-elect has pledged a moratorium",
-     "latest": "The Governor-elect has pledged a moratorium on data centre approvals until the Legislature passes new protections; she takes office on 19 Jan 2027 and can replace the current directives. Approvals to energise large data centres have been paused since 3 Aug 2026, and passing the audit does not by itself restart them. She repeated the call on 19 Nov 2026 and accepted that she cannot stop sites already under construction. A Senate bill filed for the session that opens on 12 Jan 2027, reported as Senate Bill 338 with 17 senators behind it, all but one of them Republican, would from 1 Sep 2027 limit new data centres to water-saving cooling, require yearly reports of water use and refuse a grid connection to sites that fall short. It is a filed bill, not law, and it neither extends nor lifts the current pause. Texas has had two separate pauses. The pause on environmental permits for data centre projects, ordered by the outgoing Governor on 21 Sep 2026, has ended: his office gave notice on 13 Nov and the environmental regulator resumed issuing permits on 16 Nov, according to press reports. The pause on approvals to energise, which this signpost follows, has not been lifted: the grid operator has posted no notice ending it. Press headlines of 27 Nov about Texas \"lifting its freeze on 1,800 data centres\" refer to the environmental permits; 1,800 is the number of projects the pause is said to have covered, not the number cleared. Grid approvals could restart at the earliest after the audit report of 10 Dec and the utility regulator's meeting of 17 Dec, about a month before the new Governor takes office. The current directives bind only the outgoing administration, according to a law firm's note, so she can keep, change or replace them. No legal analysis has been found on whether approvals granted before 19 Jan 2027 could be withdrawn. The queue stood at about 475 gigawatts in June 2026, of which about 9 (roughly 2%) had approval.",
-     "latestDate": "27 Nov 2026 press reports",
+     "latest": "The Governor-elect has pledged a moratorium on data centre approvals until the Legislature passes new protections; she takes office on 19 Jan 2027 and can replace the current directives. Approvals to energise large data centres have been paused since 3 Aug 2026, and passing the audit does not by itself restart them. She repeated the call on 19 Nov 2026 and accepted that she cannot stop sites already under construction. A Senate bill filed for the session that opens on 12 Jan 2027, reported as Senate Bill 338 with 17 senators behind it, all but one of them Republican, would from 1 Sep 2027 limit new data centres to water-saving cooling, require yearly reports of water use and refuse a grid connection to sites that fall short. It is a filed bill, not law, and it neither extends nor lifts the current pause. A House bill filed on 20 Nov 2026, House Bill 1273, goes further: for two years after it takes effect it would bar state agencies and local governments from issuing any permit or approval, and utilities from energising any new or expanded connection, for data centres of 20 megawatts or more, or with 50,000 square feet or more of equipment space, and would then require approval by local voters. It would take effect at once with a two-thirds vote of both chambers, otherwise on 1 Sep 2027. It is one member's filed bill, not law, and it does not change either existing pause. Texas has had two separate pauses. The pause on environmental permits for data centre projects, ordered by the outgoing Governor on 21 Sep 2026, has ended: his office gave notice on 13 Nov and the environmental regulator resumed issuing permits on 16 Nov, according to press reports. The pause on approvals to energise, which this signpost follows, has not been lifted: the grid operator has posted no notice ending it. Press headlines of 27 Nov about Texas \"lifting its freeze on 1,800 data centres\" refer to the environmental permits; 1,800 is the number of projects the pause is said to have covered, not the number cleared. Grid approvals could restart at the earliest after the audit report of 10 Dec and the utility regulator's meeting of 17 Dec, about a month before the new Governor takes office. The current directives bind only the outgoing administration, according to a law firm's note, so she can keep, change or replace them. No legal analysis has been found on whether approvals granted before 19 Jan 2027 could be withdrawn. The queue stood at about 475 gigawatts in June 2026, of which about 9 (roughly 2%) had approval.",
+     "latestDate": "House bill filed 20 Nov 2026; 27 Nov 2026 press reports",
      "source_url": "https://www.ercot.com/files/docs/2026/09/11/14-Batch-Zero-Update.pdf",
      "retrieved_on": "2026-11-20",
      "next": "Audit report 10 Dec 2026; utility regulator's meeting 17 Dec, and whether grid approvals restart before 19 Jan; Legislature convenes 12 Jan 2027; new Governor 19 Jan 2027",
      "sources": "ERCOT large-load status updates and monthly operational overview; Public Utility Commission of Texas filings",
-     "verify": "The linked update confirms the pause and the audit date. Senate Bill 338 has now been read directly (https://capitol.texas.gov/tlodocs/90R/billtext/pdf/SB00338I.pdf): it would take effect on 1 Sep 2027, allow only water-saving cooling, require yearly water-use reports and bar a grid connection for sites that do not comply; it contains no pause. The count of 17 senators is from a press report (KCBD, 19 Nov 2026). The queue of about 474 gigawatts and about 8.9 gigawatts approved to energise in June 2026 are confirmed in the grid operator's presentation to the Texas Senate of 29 Jul 2026 and its monthly overview for June. The Governor-elect's pledge and remarks, her powers and the resumed permit reviews come from a law-firm briefing and press reports, not from primary documents. Added on 30 Nov 2026 with the owner's approval: the outgoing Governor's letter of 21 Sep 2026 ordering the environmental permit pause (https://gov.texas.gov/uploads/files/press/TCEQ_Data_Center.pdf) and the grid operator's notices page and audit update of 5 Nov were read directly; no notice lifting the pause on approvals to energise was found. The dates on which environmental permits resumed and the meaning of the 1,800 figure are from press reports (Texas Tribune, 17 Nov; Bloomberg, 19 Nov; Tom's Hardware, 27 Nov), and the point that the directives bind only the outgoing administration is from a law-firm note (18 Nov). One of the 27 Nov articles, in the Financial Times, could not be opened.",
+     "verify": "The linked update confirms the pause and the audit date. Senate Bill 338 has now been read directly (https://capitol.texas.gov/tlodocs/90R/billtext/pdf/SB00338I.pdf): it would take effect on 1 Sep 2027, allow only water-saving cooling, require yearly water-use reports and bar a grid connection for sites that do not comply; it contains no pause. The count of 17 senators is from a press report (KCBD, 19 Nov 2026). The queue of about 474 gigawatts and about 8.9 gigawatts approved to energise in June 2026 are confirmed in the grid operator's presentation to the Texas Senate of 29 Jul 2026 and its monthly overview for June. The Governor-elect's pledge and remarks, her powers and the resumed permit reviews come from a law-firm briefing and press reports, not from primary documents. Added on 30 Nov 2026 with the owner's approval: the outgoing Governor's letter of 21 Sep 2026 ordering the environmental permit pause (https://gov.texas.gov/uploads/files/press/TCEQ_Data_Center.pdf) and the grid operator's notices page and audit update of 5 Nov were read directly; no notice lifting the pause on approvals to energise was found. The dates on which environmental permits resumed and the meaning of the 1,800 figure are from press reports (Texas Tribune, 17 Nov; Bloomberg, 19 Nov; Tom's Hardware, 27 Nov), and the point that the directives bind only the outgoing administration is from a law-firm note (18 Nov). One of the 27 Nov articles, in the Financial Times, could not be opened. House Bill 1273 was read directly on 3 Dec 2026 at the Legislature's site (text and history page: filed 20 Nov 2026) and added with the owner's approval on 3 Dec 2026.",
      "history": [
       {
        "date": "2026-11-19",
@@ -109,9 +118,17 @@
        "kind": "reading",
        "note": "Reading now separates the two pauses, with the owner's approval: environmental permits resumed in mid-November (press-reported); the pause on approvals to energise has not been lifted. Headline changed from 'Paused' to 'Grid approvals paused'",
        "brief": "Reports of Texas lifting its data centre freeze refer to environmental permits, which resumed in mid-November; the pause on grid approvals has not been lifted"
+      },
+      {
+       "date": "2026-11-20",
+       "kind": "reading",
+       "note": "House Bill 1273 (filed 20 Nov 2026) read directly on 3 Dec and added with the owner's approval; status kept at Not yet",
+       "brief": "A Texas House bill filed on 20 Nov would pause permits and new grid connections for large data centres for two years; it is a filed bill, not law",
+       "source_url": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01273I.htm",
+       "retrieved_on": "2026-12-03"
       }
      ],
-     "status_reviewed_on": "2026-11-21",
+     "status_reviewed_on": "2026-12-03",
      "last_checked_on": "2026-12-03",
      "threshold": "Trigger: approvals grow over 2 gigawatts a year"
     },
@@ -201,7 +218,7 @@
      "latestDate": "9 Nov 2026 filing",
      "source_url": "https://insidelines.pjm.com/ferc-accepts-pjm-reliability-backstop-proposal/",
      "retrieved_on": "2026-11-21",
-     "next": "Comments on the amendments due 30 Nov 2026; ruling requested by 29 Jan 2027; bid opening proposed 1 Mar; target reset 28 Apr 2027",
+     "next": "Ruling requested by 29 Jan 2027; bid opening proposed 1 Mar; target reset 28 Apr 2027",
      "sources": "FERC eLibrary docket alerts; PJM news releases and board materials",
      "history": [
       {
@@ -772,16 +789,25 @@
      "trigger": "Positive if a state or federal measure limits local vetoes.",
      "status": "none",
      "headline": "No override",
-     "summary": "Loudoun County instead paused new applications until as late as Sep 2027",
-     "latest": "Loudoun County, Virginia, voted 7 to 1 on 17 Nov 2026 to pause new data centre and substation applications until as late as September 2027. This is a county tightening its own rules, not a state or federal override.",
-     "latestDate": "17 Nov 2026",
+     "summary": "Loudoun County instead paused new applications until as late as Sep 2027. A federal permitting law passed Congress on 1 Dec 2026 but, press reports say, leaves local zoning alone",
+     "latest": "Loudoun County, Virginia, voted 7 to 1 on 17 Nov 2026 to pause new data centre and substation applications until as late as September 2027. This is a county tightening its own rules, not a state or federal override. At federal level, Congress passed a broad permitting law, the Bipartisan American Affordability and Jobs Act: the House approved it by 249 votes to 176 on 1 Dec 2026 and sent it to the President, who had not signed it when this was checked. According to a legal note and press reports it does not override local zoning of data centres; it eases permitting for interstate power lines and makes large data centres pay the grid costs they cause. The bill text has not been read.",
+     "latestDate": "1 Dec 2026",
      "source_url": "https://pub-loudoun.escribemeetings.com/FileStream.ashx?DocumentId=2532",
      "retrieved_on": "2026-11-20",
-     "next": "New Congress sits Jan 2027; Oregon pause ends Jul 2027",
+     "next": "President's signature on the federal permitting law; new Congress sits Jan 2027; Oregon pause ends Jul 2027",
      "sources": "Congress.gov; state bill trackers; Virginia legislative system; Federal Register",
-     "history": [],
-     "verify": "The linked county document is the proposal put to the vote. The result is confirmed by press reports only (Bisnow, Fox 5). The state permit pauses in New York, Oregon and Texas are not yet verified.",
-     "status_reviewed_on": "2026-11-20",
+     "history": [
+      {
+       "date": "2026-12-01",
+       "kind": "reading",
+       "note": "Congress passed the Bipartisan American Affordability and Jobs Act (House vote 249 to 176); press reports say it does not override local data centre zoning. Added with the owner's approval; status kept at Not yet",
+       "brief": "Congress passed a federal permitting law on 1 Dec; press reports say it does not override local zoning of data centres",
+       "source_url": "https://www.epw.senate.gov/press/rep/house-passes-capitos-bipartisan-american-affordability-and-jobs-act/",
+       "retrieved_on": "2026-12-03"
+      }
+     ],
+     "verify": "The linked county document is the proposal put to the vote. The result is confirmed by press reports only (Bisnow, Fox 5). The state permit pauses in New York, Oregon and Texas are not yet verified. The House vote of 1 Dec 2026 was read directly in a Senate committee release; that the law leaves local data centre zoning alone is from a legal note (26 Nov 2026) and press reports, and the bill text would not open. Added with the owner's approval on 3 Dec 2026, status kept at Not yet.",
+     "status_reviewed_on": "2026-12-03",
      "last_checked_on": "2026-12-03",
      "threshold": "Trigger: a measure that limits local vetoes"
     },
@@ -941,12 +967,12 @@
      "trigger": "Watch the 80% hourly renewables match, the 10 megawatt threshold and the five-year phase-in.",
      "status": "neg",
      "headline": "In force",
-     "summary": "Spain's decree has been in force since 22 Nov 2026 with the 80% hourly renewables match kept. The party that pledged to repeal it won the election of 29 Nov and a court challenge has been filed, press reports say",
-     "latest": "Spain's royal decree on data centres (Royal Decree 1032/2026) was published in the official gazette on 21 Nov 2026 and has been in force since 22 Nov. The Council of Ministers approved it on 20 Nov, nine days before the general election. The terms this signpost watches are all in the published text. It applies to data centres with a grid access capacity of 10 megawatts or more, including projects that hold grid permits but are not yet connected; sites already connected are outside it. There are two separate 80% tests. In every hour, at least 80% of the electricity used must be backed by renewable power generated in that same hour. And 80% of total consumption must come from self-generation or long-term contracts with renewable or storage plants in Spain that are no more than 36 months older than the data centre, with exceptions that include solar plants which had no such contract when the decree took effect. For five years there is an easier route for sites able to cut their demand to zero when the grid operator calls: 60% in peak-tariff hours until the end of 2028, then 70% in peak hours and 60% in the next tariff band; it is open only to sites operating before 31 Dec 2030. Projects that hold permits have six months to show they comply or the permits lapse; pending applications are refused after three months; either can withdraw within six months without losing its deposits. A site that falls short pays a monthly charge of between €6 and €25 per megawatt-hour on the test for new renewable supply, and between €2 and €16 on the hourly test. The published text does not contain the loss of grid-access rights for up to three years that was reported at approval; it says permits can be suspended or revoked only as existing laws provide. What is not settled: the Partido Popular (People's Party), which pledged before the vote to repeal the decree, came first in the general election of 29 Nov 2026 and can reach a majority with Vox, according to press reports of the provisional count (132 and 52 seats; a majority is 176). No government has been formed, and no statement on the decree since the election has been found. Until a repeal or a court suspension, the decree remains law and its deadlines keep running. The data centre industry association filed a challenge at the Supreme Court on 24 Nov 2026 and asked for the decree to be suspended while the case is heard, according to press reports; the court has not ruled. Aragón's regional government agreed on 26 Nov to file its own challenge, and Madrid has said it will. Why the Partido Popular objects: its economy spokesman said the decree in practice prohibits new data centres and that the party would replace it with a law that allows them to be built. The regions it governs, among them Aragón and Madrid, host most of the large projects. The government's case: the energy minister said data centres have already been granted about 15 gigawatts of grid access, roughly 40% of Spain's peak demand, and that without the decree households and businesses would pay about €5 billion more on their bills and industry about 25% more for energy.",
-     "latestDate": "Decree 21 Nov 2026; election 29 Nov 2026 (press-reported)",
+     "summary": "Spain's decree has been in force since 22 Nov 2026 with the 80% hourly renewables match kept. The party that pledged to repeal it won the election of 29 Nov and the Supreme Court has refused an immediate halt while it weighs suspension, press reports say",
+     "latest": "Spain's royal decree on data centres (Royal Decree 1032/2026) was published in the official gazette on 21 Nov 2026 and has been in force since 22 Nov. The Council of Ministers approved it on 20 Nov, nine days before the general election. The terms this signpost watches are all in the published text. It applies to data centres with a grid access capacity of 10 megawatts or more, including projects that hold grid permits but are not yet connected; sites already connected are outside it. There are two separate 80% tests. In every hour, at least 80% of the electricity used must be backed by renewable power generated in that same hour. And 80% of total consumption must come from self-generation or long-term contracts with renewable or storage plants in Spain that are no more than 36 months older than the data centre, with exceptions that include solar plants which had no such contract when the decree took effect. For five years there is an easier route for sites able to cut their demand to zero when the grid operator calls: 60% in peak-tariff hours until the end of 2028, then 70% in peak hours and 60% in the next tariff band; it is open only to sites operating before 31 Dec 2030. Projects that hold permits have six months to show they comply or the permits lapse; pending applications are refused after three months; either can withdraw within six months without losing its deposits. A site that falls short pays a monthly charge of between €6 and €25 per megawatt-hour on the test for new renewable supply, and between €2 and €16 on the hourly test. The published text does not contain the loss of grid-access rights for up to three years that was reported at approval; it says permits can be suspended or revoked only as existing laws provide. What is not settled: the Partido Popular (People's Party), which pledged before the vote to repeal the decree, came first in the general election of 29 Nov 2026 and can reach a majority with Vox, according to press reports of the provisional count (132 and 52 seats; a majority is 176). No government has been formed; the new parliament sits on 23 Dec 2026. No statement on the decree from the party's national leadership since the election has been found; Madrid's regional president, of the same party, asked on 2 Dec for it to be repealed. Until a repeal or a court suspension, the decree remains law and its deadlines keep running. The Supreme Court has admitted challenges from the data centre industry association, the property company Merlin Properties and Aragón's regional government, according to press reports of 2 Dec 2026. In an order dated 24 Nov it refused to suspend the decree immediately without hearing the government, finding no special urgency; the ordinary request for suspension is still pending, the caretaker government has been given time to respond, and a ruling is expected before 22 Feb 2027, when the deadline for pending applications ends. Madrid has said it will also file a challenge. Why the Partido Popular objects: its economy spokesman said the decree in practice prohibits new data centres and that the party would replace it with a law that allows them to be built. The regions it governs, among them Aragón and Madrid, host most of the large projects. The government's case: the energy minister said data centres have already been granted about 15 gigawatts of grid access, roughly 40% of Spain's peak demand, and that without the decree households and businesses would pay about €5 billion more on their bills and industry about 25% more for energy.",
+     "latestDate": "Decree 21 Nov 2026; court news 2 Dec 2026 (press-reported)",
      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24439",
      "retrieved_on": "2026-11-25",
-     "next": "Forming of a new government and any move to repeal the decree; Supreme Court ruling on suspension; deadlines for pending applications (about 22 Feb 2027) and permit-holders (about 22 May 2027)",
+     "next": "Forming of a new government and any move to repeal the decree; Supreme Court ruling on suspension, expected before 22 Feb 2027; new parliament sits 23 Dec 2026; deadlines for pending applications (about 22 Feb 2027) and permit-holders (about 22 May 2027)",
      "sources": "Spain's official gazette; Council of Ministers references; energy ministry; Council of State",
      "history": [
       {
@@ -975,10 +1001,16 @@
        "kind": "reading",
        "note": "Election of 29 Nov and Supreme Court filing of 24 Nov added from press reports; owner kept the status at Turned negative on 30 Nov 2026",
        "brief": "The party that pledged to repeal Spain's data centre decree won the election of 29 Nov; the industry's Supreme Court challenge is filed. The decree remains law"
+      },
+      {
+       "date": "2026-12-02",
+       "kind": "reading",
+       "note": "Press reports: the Supreme Court admitted three challenges and refused an immediate suspension; the ordinary suspension request is pending. Added with the owner's approval; status kept at Turned negative",
+       "brief": "Spain's Supreme Court refused to halt the data centre decree immediately, press reports say; a ruling on suspension is expected before 22 Feb 2027"
       }
      ],
-     "verify": "The decree text was read directly in the official gazette (linked). The approval is in the energy ministry's press release (https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/noviembre/el-gobierno-aprueba-el-real-decreto-para-la-sostenibilidad-energ.html). The planned court challenges and the opposition's pledge to repeal are from press reports (El Español, Europa Press, El Correo Gallego, 23 Nov 2026). The opposition's reasons and the minister's figures are also from press reports (El Español, elDiario Aragón, 20 Nov 2026), not from a party or ministry document. The election result (provisional count; the official results site would not open), the Supreme Court filing of 24 Nov and Aragón's decision of 26 Nov are from press reports (EFE, Europa Press, El Español, Demócrata, 25 to 29 Nov 2026). The owner reviewed this on 30 Nov 2026 and kept the status.",
-     "status_reviewed_on": "2026-11-30",
+     "verify": "The decree text was read directly in the official gazette (linked). The approval is in the energy ministry's press release (https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/noviembre/el-gobierno-aprueba-el-real-decreto-para-la-sostenibilidad-energ.html). The planned court challenges and the opposition's pledge to repeal are from press reports (El Español, Europa Press, El Correo Gallego, 23 Nov 2026). The opposition's reasons and the minister's figures are also from press reports (El Español, elDiario Aragón, 20 Nov 2026), not from a party or ministry document. The election result (provisional count; the official results site would not open), the Supreme Court filing of 24 Nov and Aragón's decision of 26 Nov are from press reports (EFE, Europa Press, El Español, Demócrata, 25 to 29 Nov 2026). The owner reviewed this on 30 Nov 2026 and kept the status. The Supreme Court's steps reported on 2 Dec 2026 (EFE and Europa Press) and the post-election statements are from press reports only; no court document was found. Added with the owner's approval on 3 Dec 2026, status kept at Turned negative.",
+     "status_reviewed_on": "2026-12-03",
      "last_checked_on": "2026-12-03",
      "threshold": "Watch: 80% hourly match, 10 megawatt threshold, five-year phase-in"
     },
@@ -1126,12 +1158,12 @@
      "trigger": "The draft requires 0.1 litres per kilowatt-hour or less.",
      "status": "neg",
      "headline": "In force",
-     "summary": "Spain's decree has been in force since 22 Nov 2026 keeping the top water-efficiency class for sites of 10 megawatts or more that are not yet connected. The party that pledged to repeal the decree won the election of 29 Nov, press reports say",
-     "latest": "Spain's royal decree on data centres (Royal Decree 1032/2026) was published in the official gazette on 21 Nov 2026 and has been in force since 22 Nov. The water rule is in the published text: data centres must reach class A, the top class for water use on the European Union's data centre label, once that label exists. Until then the ceiling is a water-use ratio of 0.1 or less, calculated under the European Union's reporting rules; the decree gives the figure without a unit (the draft gave it as litres of water per kilowatt-hour). The text now shows who is covered and when. There is no separate water threshold: the rule applies to every data centre with a grid access capacity of 10 megawatts or more that is applying for grid access or holds permits but was not yet connected on 22 Nov 2026, which is wider than the draft's new sites. Sites already connected are not covered. The level must be met one year after a site starts operating. The text has no exemption for reclaimed or non-drinking water. Projects under European Union digital-sovereignty programmes, such as AI gigafactories, get easier steps: 0.4, then 0.2, then 0.1 for those starting from 2030. What is not settled: the Partido Popular (People's Party), which pledged before the vote to repeal the decree, came first in the general election of 29 Nov 2026 and can reach a majority with Vox, according to press reports of the provisional count (132 and 52 seats; a majority is 176). No government has been formed, and no statement on the decree since the election has been found. Until a repeal or a court suspension, the decree remains law and its deadlines keep running. The data centre industry association filed a challenge at the Supreme Court on 24 Nov 2026 and asked for the decree to be suspended while the case is heard, according to press reports; the court has not ruled. Aragón's regional government agreed on 26 Nov to file its own challenge, and Madrid has said it will. The objections of the Partido Popular and of the court challenges reported so far are aimed at the electricity rules; none found so far is aimed at the water rule, but a repeal or suspension would remove both. The government's case is that data centres' demand on the grid would otherwise raise bills for households and industry.",
-     "latestDate": "Decree 21 Nov 2026; election 29 Nov 2026 (press-reported)",
+     "summary": "Spain's decree has been in force since 22 Nov 2026 keeping the top water-efficiency class for sites of 10 megawatts or more that are not yet connected. The party that pledged to repeal the decree won the election of 29 Nov and the Supreme Court has refused an immediate halt, press reports say",
+     "latest": "Spain's royal decree on data centres (Royal Decree 1032/2026) was published in the official gazette on 21 Nov 2026 and has been in force since 22 Nov. The water rule is in the published text: data centres must reach class A, the top class for water use on the European Union's data centre label, once that label exists. Until then the ceiling is a water-use ratio of 0.1 or less, calculated under the European Union's reporting rules; the decree gives the figure without a unit (the draft gave it as litres of water per kilowatt-hour). The text now shows who is covered and when. There is no separate water threshold: the rule applies to every data centre with a grid access capacity of 10 megawatts or more that is applying for grid access or holds permits but was not yet connected on 22 Nov 2026, which is wider than the draft's new sites. Sites already connected are not covered. The level must be met one year after a site starts operating. The text has no exemption for reclaimed or non-drinking water. Projects under European Union digital-sovereignty programmes, such as AI gigafactories, get easier steps: 0.4, then 0.2, then 0.1 for those starting from 2030. What is not settled: the Partido Popular (People's Party), which pledged before the vote to repeal the decree, came first in the general election of 29 Nov 2026 and can reach a majority with Vox, according to press reports of the provisional count (132 and 52 seats; a majority is 176). No government has been formed; the new parliament sits on 23 Dec 2026. No statement on the decree from the party's national leadership since the election has been found; Madrid's regional president, of the same party, asked on 2 Dec for it to be repealed. Until a repeal or a court suspension, the decree remains law and its deadlines keep running. The Supreme Court has admitted challenges from the data centre industry association, the property company Merlin Properties and Aragón's regional government, according to press reports of 2 Dec 2026. In an order dated 24 Nov it refused to suspend the decree immediately without hearing the government, finding no special urgency; the ordinary request for suspension is still pending, the caretaker government has been given time to respond, and a ruling is expected before 22 Feb 2027, when the deadline for pending applications ends. Madrid has said it will also file a challenge. The objections of the Partido Popular and of the court challenges reported so far are aimed at the electricity rules; none found so far is aimed at the water rule, but a repeal or suspension would remove both. The government's case is that data centres' demand on the grid would otherwise raise bills for households and industry.",
+     "latestDate": "Decree 21 Nov 2026; court news 2 Dec 2026 (press-reported)",
      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24439",
      "retrieved_on": "2026-11-25",
-     "next": "Forming of a new government and any move to repeal the decree; Supreme Court ruling on suspension; permit-holders have until about 22 May 2027 to commit to the rule",
+     "next": "Forming of a new government and any move to repeal the decree; Supreme Court ruling on suspension, expected before 22 Feb 2027; new parliament sits 23 Dec 2026; permit-holders have until about 22 May 2027 to commit to the rule",
      "sources": "Spain's official gazette; energy ministry; river-basin authorities",
      "history": [
       {
@@ -1160,10 +1192,16 @@
        "kind": "reading",
        "note": "Election of 29 Nov and Supreme Court filing of 24 Nov added from press reports; owner kept the status at Turned negative on 30 Nov 2026",
        "brief": "The party that pledged to repeal Spain's data centre decree won the election of 29 Nov; the industry's Supreme Court challenge is filed. The decree remains law"
+      },
+      {
+       "date": "2026-12-02",
+       "kind": "reading",
+       "note": "Press reports: the Supreme Court admitted three challenges and refused an immediate suspension; the ordinary suspension request is pending. Added with the owner's approval; status kept at Turned negative",
+       "brief": "Spain's Supreme Court refused to halt the data centre decree immediately, press reports say; a ruling on suspension is expected before 22 Feb 2027"
       }
      ],
-     "verify": "The decree text was read directly in the official gazette (linked). The European Union regulation that defines how the 0.1 ratio is calculated was not opened, so its unit is not confirmed from the decree. The planned court challenges and the opposition's pledge to repeal are from press reports (El Español, Europa Press, El Correo Gallego, 23 Nov 2026). The election result (provisional count; the official results site would not open), the Supreme Court filing of 24 Nov and Aragón's decision of 26 Nov are from press reports (EFE, Europa Press, El Español, Demócrata, 25 to 29 Nov 2026). The owner reviewed this on 30 Nov 2026 and kept the status.",
-     "status_reviewed_on": "2026-11-30",
+     "verify": "The decree text was read directly in the official gazette (linked). The European Union regulation that defines how the 0.1 ratio is calculated was not opened, so its unit is not confirmed from the decree. The planned court challenges and the opposition's pledge to repeal are from press reports (El Español, Europa Press, El Correo Gallego, 23 Nov 2026). The election result (provisional count; the official results site would not open), the Supreme Court filing of 24 Nov and Aragón's decision of 26 Nov are from press reports (EFE, Europa Press, El Español, Demócrata, 25 to 29 Nov 2026). The owner reviewed this on 30 Nov 2026 and kept the status. The Supreme Court's steps reported on 2 Dec 2026 (EFE and Europa Press) and the post-election statements are from press reports only; no court document was found. Added with the owner's approval on 3 Dec 2026, status kept at Turned negative.",
+     "status_reviewed_on": "2026-12-03",
      "last_checked_on": "2026-12-03",
      "threshold": "Watch: 0.1 litres per kilowatt-hour or less"
     },
@@ -1746,22 +1784,28 @@
      "trigger": "Positive if Johor's reserve margin holds up as data centres connect and dams stay normal through the dry season. Negative if the margin shrinks or several Johor dams reach alert or critical level.",
      "status": "none",
      "headline": "14.4% reserve margin",
-     "summary": "Johor's treated-water reserve margin is about 14.4% statewide, as stated in Parliament in June 2026. Six of its dams were at warning level and one at alert on 28 Aug 2026",
-     "latest": "Johor reserve margin about 14.4% statewide, as stated in Parliament on 24 Jun 2026. A brokerage estimate puts it at about 12.8%. On dam levels: On 28 Aug 2026 the water regulator listed six Johor dams at warning level and one, Labong, at alert, during dry weather. In September 2026 Johor turned to cloud seeding and water transfers as Machap dam fell. Levels since then have not been checked.",
-     "latestDate": "Reserve margin 24 Jun 2026; dam levels 28 Aug 2026",
+     "summary": "Johor's treated-water reserve margin is about 14.4% statewide, as stated in Parliament in June 2026. Press reports put five of its dams at warning level and three at alert on 2 Nov 2026, and the state is preparing for a dry start to 2027",
+     "latest": "Johor reserve margin about 14.4% statewide, as stated in Parliament on 24 Jun 2026. A brokerage estimate puts it at about 12.8%. On dam levels: On 28 Aug 2026 the water regulator listed six Johor dams at warning level and one, Labong, at alert, during dry weather. In September 2026 Johor turned to cloud seeding and water transfers as Machap dam fell. Press reports of the regulator's reading of 2 Nov 2026 list five Johor dams at warning level (Lebam, at 17% of capacity, Gunung Pulai 2, Pontian Kechil, Lower Layang and Upper Layang) and three at alert (Gunung Pulai 1, Labong and Congok); the same report describes warning as the more serious of the two levels, which has not been confirmed at the regulator. On 20 Nov the state told its assembly that six dams were being monitored for falling levels and that Machap and Lebam do not supply operating data centres. On 23 Nov it said 13 treatment plants in five districts are at risk in a forecast El Niño, with the main concern from late January to mid-March 2027; it listed water transfers, extra pumping and cloud seeding to June 2027, and said scheduled supply would be considered as a last resort. No December reading has been found.",
+     "latestDate": "Reserve margin 24 Jun 2026; dam levels 2 Nov 2026; state assembly 23 Nov 2026 (press-reported)",
      "source_url": null,
      "retrieved_on": null,
-     "next": "Regulator's next dam status; 2027 dry season",
+     "next": "Regulator's next dam status; dry spell forecast for late January to mid-March 2027",
      "sources": "Malaysia's water regulator fact book; Ranhill SAJ filings; Thai reservoir data; Mumbai lake levels; India's reservoir bulletin; National Water Services Commission; Johor water regulator; Bernama",
-     "verify": "The reserve margin is from press reports of the parliamentary statement (The Star). The dam levels are from press reports of the regulator's update; current levels have not been checked.",
+     "verify": "The reserve margin is from press reports of the parliamentary statement (The Star). The dam levels are from press reports of the regulator's update; current levels have not been checked. The November dam readings and the state assembly answers of 20 and 23 Nov 2026 are from press reports (Citizens Journal, 3 Nov; Bernama and Utusan, 20 Nov; Malay Mail, 23 Nov); the regulator's page would not open. Added with the owner's approval on 3 Dec 2026, status kept at Not yet.",
      "history": [
       {
        "date": "2026-11-25",
        "kind": "note",
        "note": "Rescoped by the owner from the whole region to Johor, and Johor reservoir levels (formerly its own signpost) merged in"
+      },
+      {
+       "date": "2026-11-23",
+       "kind": "reading",
+       "note": "Press reports added with the owner's approval: regulator's reading of 2 Nov (five dams at warning, three at alert) and state assembly answers of 20 and 23 Nov on a forecast El Niño; status kept at Not yet",
+       "brief": "Johor told its assembly that 13 water treatment plants are at risk in a forecast El Niño to March 2027, with rationing a last resort, press reports say"
       }
      ],
-     "status_reviewed_on": "2026-11-20",
+     "status_reviewed_on": "2026-12-03",
      "last_checked_on": "2026-12-03",
      "threshold": "Trigger: reserve margin holds and dams stay normal; negative if several dams reach alert or critical"
     },
