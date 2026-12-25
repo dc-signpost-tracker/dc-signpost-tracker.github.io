@@ -1,5 +1,5 @@
 {
- "run_on": "2026-12-24",
+ "run_on": "2026-12-25",
  "feeds": {
   "federal_register_ferc_large_load": {
    "state": "ok",
@@ -17,8 +17,9 @@
    "new": 0
   },
   "boe_daily_summary": {
-   "state": "failed",
-   "detail": "URLError: <urlopen error timed out>"
+   "state": "ok",
+   "found": 0,
+   "new": 0
   }
  }
 }
